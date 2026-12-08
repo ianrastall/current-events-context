@@ -1,0 +1,886 @@
+schema_version: extraction-1.0
+date: '2026-12-07'
+source_page:
+  page: Portal:Current events/2026 December 7
+  revision_id: 1390262771
+  revision_timestamp: '2026-12-08T12:31:27Z'
+  source_mode: wikitext
+  source_sha256: c383d04ddcd53bedb88f98b274e6e124246e208d0563379cf3b291925ba2cba2
+categories:
+- name: Armed conflicts and attacks
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 4
+    raw: '*[[Middle Eastern crisis (2023–present)|Middle Eastern crisis]]'
+    text: Middle Eastern crisis
+    links:
+    - surface: Middle Eastern crisis
+      target: Middle Eastern crisis (2023–present)
+      red_link: null
+      raw: '[[Middle Eastern crisis (2023–present)|Middle Eastern crisis]]'
+    citations: []
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 5
+    raw: '**[[2026 Yemen offensives]]'
+    text: 2026 Yemen offensives
+    links:
+    - surface: 2026 Yemen offensives
+      target: 2026 Yemen offensives
+      red_link: null
+      raw: '[[2026 Yemen offensives]]'
+    citations: []
+  - role: event
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 1
+    - 1
+    - 1
+    parent_path:
+    - 1
+    - 1
+    line: 6
+    raw: '***[[Houthis]] claim that nine people were killed by Saudi airstrikes across the [[Dhale Governorate|Dhale]], [[Ibb Governorate|Ibb]], [[Sanaa]], and [[Taiz Governorate|Taiz]] governorates in [[Yemen]], in retaliation for a Houthi drone strike on [[Al Faisaliah Tower]] in [[Riyadh]], [[Saudi Arabia]], the day before. [https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit (AFP via France 24)]'
+    text: Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in Yemen, in retaliation for a Houthi drone strike on Al Faisaliah Tower in Riyadh, Saudi Arabia, the day before.
+    links:
+    - surface: Houthis
+      target: Houthis
+      red_link: null
+      raw: '[[Houthis]]'
+    - surface: Dhale
+      target: Dhale Governorate
+      red_link: null
+      raw: '[[Dhale Governorate|Dhale]]'
+    - surface: Ibb
+      target: Ibb Governorate
+      red_link: null
+      raw: '[[Ibb Governorate|Ibb]]'
+    - surface: Sanaa
+      target: Sanaa
+      red_link: null
+      raw: '[[Sanaa]]'
+    - surface: Taiz
+      target: Taiz Governorate
+      red_link: null
+      raw: '[[Taiz Governorate|Taiz]]'
+    - surface: Yemen
+      target: Yemen
+      red_link: null
+      raw: '[[Yemen]]'
+    - surface: Al Faisaliah Tower
+      target: Al Faisaliah Tower
+      red_link: null
+      raw: '[[Al Faisaliah Tower]]'
+    - surface: Riyadh
+      target: Riyadh
+      red_link: null
+      raw: '[[Riyadh]]'
+    - surface: Saudi Arabia
+      target: Saudi Arabia
+      red_link: null
+      raw: '[[Saudi Arabia]]'
+    citations:
+    - url: https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit
+      display: (AFP via France 24)
+      publisher: AFP
+      via: France 24
+      language: null
+      raw: '[https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit (AFP via France 24)]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 2
+    parent_path: null
+    line: 7
+    raw: '*[[2026 Afghanistan–Pakistan war]]'
+    text: 2026 Afghanistan–Pakistan war
+    links:
+    - surface: 2026 Afghanistan–Pakistan war
+      target: 2026 Afghanistan–Pakistan war
+      red_link: null
+      raw: '[[2026 Afghanistan–Pakistan war]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 2
+    - 1
+    parent_path:
+    - 2
+    line: 8
+    raw: '**[[Pakistan Armed Forces|Pakistan]] launches [[airstrike]]s against a security outpost in [[Nimruz Province]], [[Afghanistan]], killing at least three security personnel and injuring four others. [https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/ (Reuters)]'
+    text: Pakistan launches airstrikes against a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others.
+    links:
+    - surface: Pakistan
+      target: Pakistan Armed Forces
+      red_link: null
+      raw: '[[Pakistan Armed Forces|Pakistan]]'
+    - surface: airstrike
+      target: airstrike
+      red_link: null
+      raw: '[[airstrike]]'
+    - surface: Nimruz Province
+      target: Nimruz Province
+      red_link: null
+      raw: '[[Nimruz Province]]'
+    - surface: Afghanistan
+      target: Afghanistan
+      red_link: null
+      raw: '[[Afghanistan]]'
+    citations:
+    - url: https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/ (Reuters)]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 3
+    parent_path: null
+    line: 9
+    raw: '*[[War on drugs]]'
+    text: War on drugs
+    links:
+    - surface: War on drugs
+      target: War on drugs
+      red_link: null
+      raw: '[[War on drugs]]'
+    citations: []
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 3
+    - 1
+    parent_path:
+    - 3
+    line: 10
+    raw: '**[[Brazilian drug war]]'
+    text: Brazilian drug war
+    links:
+    - surface: Brazilian drug war
+      target: Brazilian drug war
+      red_link: null
+      raw: '[[Brazilian drug war]]'
+    citations: []
+  - role: event
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 3
+    - 1
+    - 1
+    parent_path:
+    - 3
+    - 1
+    line: 11
+    raw: '***[[Bolivia]]n [[Bolivian National Police|police]] repel an attack by 32 gunmen on a hospital in [[Santa Cruz de la Sierra]] aimed at freeing [[Brazil]]ian [[Illegal drug trade|drug trafficker]] Engri Junior de Almeida Maia, who remains in police custody pending [[extradition]]. [https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss (AFP)]'
+    text: Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.
+    links:
+    - surface: Bolivia
+      target: Bolivia
+      red_link: null
+      raw: '[[Bolivia]]'
+    - surface: police
+      target: Bolivian National Police
+      red_link: null
+      raw: '[[Bolivian National Police|police]]'
+    - surface: Santa Cruz de la Sierra
+      target: Santa Cruz de la Sierra
+      red_link: null
+      raw: '[[Santa Cruz de la Sierra]]'
+    - surface: Brazil
+      target: Brazil
+      red_link: null
+      raw: '[[Brazil]]'
+    - surface: drug trafficker
+      target: Illegal drug trade
+      red_link: null
+      raw: '[[Illegal drug trade|drug trafficker]]'
+    - surface: extradition
+      target: extradition
+      red_link: null
+      raw: '[[extradition]]'
+    citations:
+    - url: https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss
+      display: (AFP)
+      publisher: AFP
+      via: null
+      language: null
+      raw: '[https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss (AFP)]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 4
+    parent_path: null
+    line: 12
+    raw: '*[[Somali Civil War (2009–present)|Somali Civil War]]'
+    text: Somali Civil War
+    links:
+    - surface: Somali Civil War
+      target: Somali Civil War (2009–present)
+      red_link: null
+      raw: '[[Somali Civil War (2009–present)|Somali Civil War]]'
+    citations: []
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 4
+    - 1
+    parent_path:
+    - 4
+    line: 13
+    raw: '**[[2026 Baidoa clashes]]'
+    text: 2026 Baidoa clashes
+    links:
+    - surface: 2026 Baidoa clashes
+      target: 2026 Baidoa clashes
+      red_link: null
+      raw: '[[2026 Baidoa clashes]]'
+    citations: []
+  - role: event
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 4
+    - 1
+    - 1
+    parent_path:
+    - 4
+    - 1
+    line: 14
+    raw: '***Clashes continues for the second consecutive day between [[Somali Armed Forces|government forces]] and former [[List of leaders of South West State of Somalia|state president]] [[Abdiaziz Laftagareen]]''s loyalists in [[Baidoa]], [[South West State of Somalia|South West State]], [[Somalia]], with a total of nearly 200 fatalities confirmed. [https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e (AP)]'
+    text: Clashes continues for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with a total of nearly 200 fatalities confirmed.
+    links:
+    - surface: government forces
+      target: Somali Armed Forces
+      red_link: null
+      raw: '[[Somali Armed Forces|government forces]]'
+    - surface: state president
+      target: List of leaders of South West State of Somalia
+      red_link: null
+      raw: '[[List of leaders of South West State of Somalia|state president]]'
+    - surface: Abdiaziz Laftagareen
+      target: Abdiaziz Laftagareen
+      red_link: null
+      raw: '[[Abdiaziz Laftagareen]]'
+    - surface: Baidoa
+      target: Baidoa
+      red_link: null
+      raw: '[[Baidoa]]'
+    - surface: South West State
+      target: South West State of Somalia
+      red_link: null
+      raw: '[[South West State of Somalia|South West State]]'
+    - surface: Somalia
+      target: Somalia
+      red_link: null
+      raw: '[[Somalia]]'
+    citations:
+    - url: https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e
+      display: (AP)
+      publisher: AP
+      via: null
+      language: null
+      raw: '[https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e (AP)]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 5
+    parent_path: null
+    line: 15
+    raw: '*[[Sudanese civil war (2023–present)|Sudanese civil war]]'
+    text: Sudanese civil war
+    links:
+    - surface: Sudanese civil war
+      target: Sudanese civil war (2023–present)
+      red_link: null
+      raw: '[[Sudanese civil war (2023–present)|Sudanese civil war]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 5
+    - 1
+    parent_path:
+    - 5
+    line: 16
+    raw: '**[[Human Rights Watch]] reports finding evidence that the [[United Arab Emirates]] trained [[Colombia]]n mercenaries and [[Rapid Support Forces]] fighters and issued operational instructions during the [[Sudan]]ese civil war. [https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/ (Reuters)]'
+    text: Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.
+    links:
+    - surface: Human Rights Watch
+      target: Human Rights Watch
+      red_link: null
+      raw: '[[Human Rights Watch]]'
+    - surface: United Arab Emirates
+      target: United Arab Emirates
+      red_link: null
+      raw: '[[United Arab Emirates]]'
+    - surface: Colombia
+      target: Colombia
+      red_link: null
+      raw: '[[Colombia]]'
+    - surface: Rapid Support Forces
+      target: Rapid Support Forces
+      red_link: null
+      raw: '[[Rapid Support Forces]]'
+    - surface: Sudan
+      target: Sudan
+      red_link: null
+      raw: '[[Sudan]]'
+    citations:
+    - url: https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/ (Reuters)]'
+  line: 3
+  raw: '''''''Armed conflicts and attacks'''''''
+- name: Business and economy
+  links: []
+  citations: []
+  entries:
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 19
+    raw: '*[[United States|American]] [[Mass media in the United States|mass media]] corporation [[The New York Times Company|The New York Times]] agrees to [[Mergers and acquisitions|acquire]] the [[New Zealand]]-based online [[Social cataloging application|social cataloguing]] platform [[Letterboxd]] for [[United States dollar|US$]]330 million ([[New Zealand dollar|NZ$]]610 million). The transaction is expected to conclude in early 2027. [https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million (AFP)] [https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/ (Reuters)]'
+    text: American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027.
+    links:
+    - surface: American
+      target: United States
+      red_link: null
+      raw: '[[United States|American]]'
+    - surface: mass media
+      target: Mass media in the United States
+      red_link: null
+      raw: '[[Mass media in the United States|mass media]]'
+    - surface: The New York Times
+      target: The New York Times Company
+      red_link: null
+      raw: '[[The New York Times Company|The New York Times]]'
+    - surface: acquire
+      target: Mergers and acquisitions
+      red_link: null
+      raw: '[[Mergers and acquisitions|acquire]]'
+    - surface: New Zealand
+      target: New Zealand
+      red_link: null
+      raw: '[[New Zealand]]'
+    - surface: social cataloguing
+      target: Social cataloging application
+      red_link: null
+      raw: '[[Social cataloging application|social cataloguing]]'
+    - surface: Letterboxd
+      target: Letterboxd
+      red_link: null
+      raw: '[[Letterboxd]]'
+    - surface: US$
+      target: United States dollar
+      red_link: null
+      raw: '[[United States dollar|US$]]'
+    - surface: NZ$
+      target: New Zealand dollar
+      red_link: null
+      raw: '[[New Zealand dollar|NZ$]]'
+    citations:
+    - url: https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million
+      display: (AFP)
+      publisher: AFP
+      via: null
+      language: null
+      raw: '[https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million (AFP)]'
+    - url: https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/ (Reuters)]'
+  line: 18
+  raw: '''''''Business and economy'''''''
+- name: Disasters and accidents
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 22
+    raw: '*[[2026–2027 El Niño event]]'
+    text: 2026–2027 El Niño event
+    links:
+    - surface: 2026–2027 El Niño event
+      target: 2026–2027 El Niño event
+      red_link: null
+      raw: '[[2026–2027 El Niño event]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 23
+    raw: '**[[Ecuador]]ian authorities search for up to 12 missing people in [[San Vicente, Ecuador|San Vicente]], [[Manabí Province]], after heavy rainfall associated with [[El Niño–Southern Oscillation|El Niño]] caused floods and landslides that killed at least nine people nationwide, including five children. [https://www.france24.com/en/live-news/20261207-a-dozen-ecuadorans-missing-in-deadly-el-nino-floods (AFP via France 24)]'
+    text: Ecuadorian authorities search for up to 12 missing people in San Vicente, Manabí Province, after heavy rainfall associated with El Niño caused floods and landslides that killed at least nine people nationwide, including five children.
+    links:
+    - surface: Ecuador
+      target: Ecuador
+      red_link: null
+      raw: '[[Ecuador]]'
+    - surface: San Vicente
+      target: San Vicente, Ecuador
+      red_link: null
+      raw: '[[San Vicente, Ecuador|San Vicente]]'
+    - surface: Manabí Province
+      target: Manabí Province
+      red_link: null
+      raw: '[[Manabí Province]]'
+    - surface: El Niño
+      target: El Niño–Southern Oscillation
+      red_link: null
+      raw: '[[El Niño–Southern Oscillation|El Niño]]'
+    citations:
+    - url: https://www.france24.com/en/live-news/20261207-a-dozen-ecuadorans-missing-in-deadly-el-nino-floods
+      display: (AFP via France 24)
+      publisher: AFP
+      via: France 24
+      language: null
+      raw: '[https://www.france24.com/en/live-news/20261207-a-dozen-ecuadorans-missing-in-deadly-el-nino-floods (AFP via France 24)]'
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 2
+    parent_path: null
+    line: 24
+    raw: '*An [[Illegal mining|illegal]] [[Gold mining|gold mine]] collapses in [[Lilongwe]], [[Malawi]], killing six people, including two minors, and wounding three more. [https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html (Xinhua)]'
+    text: An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more.
+    links:
+    - surface: illegal
+      target: Illegal mining
+      red_link: null
+      raw: '[[Illegal mining|illegal]]'
+    - surface: gold mine
+      target: Gold mining
+      red_link: null
+      raw: '[[Gold mining|gold mine]]'
+    - surface: Lilongwe
+      target: Lilongwe
+      red_link: null
+      raw: '[[Lilongwe]]'
+    - surface: Malawi
+      target: Malawi
+      red_link: null
+      raw: '[[Malawi]]'
+    citations:
+    - url: https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html
+      display: (Xinhua)
+      publisher: Xinhua
+      via: null
+      language: null
+      raw: '[https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html (Xinhua)]'
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 3
+    parent_path: null
+    line: 25
+    raw: '*Fourteen people are injured after an explosion at a [[Coal mining|coal mine]] in [[Amasra District]], [[Bartın Province]], [[Turkey]]. [https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048 (''''Türkiye'''')] [https://english.news.cn/20261208/848cfb59f7fe4e4bab54adf7804228a3/c.html (Xinhua)]'
+    text: Fourteen people are injured after an explosion at a coal mine in Amasra District, Bartın Province, Turkey.
+    links:
+    - surface: coal mine
+      target: Coal mining
+      red_link: null
+      raw: '[[Coal mining|coal mine]]'
+    - surface: Amasra District
+      target: Amasra District
+      red_link: null
+      raw: '[[Amasra District]]'
+    - surface: Bartın Province
+      target: Bartın Province
+      red_link: null
+      raw: '[[Bartın Province]]'
+    - surface: Turkey
+      target: Turkey
+      red_link: null
+      raw: '[[Turkey]]'
+    citations:
+    - url: https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048
+      display: (Türkiye)
+      publisher: Türkiye
+      via: null
+      language: null
+      raw: '[https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048 (''''Türkiye'''')]'
+    - url: https://english.news.cn/20261208/848cfb59f7fe4e4bab54adf7804228a3/c.html
+      display: (Xinhua)
+      publisher: Xinhua
+      via: null
+      language: null
+      raw: '[https://english.news.cn/20261208/848cfb59f7fe4e4bab54adf7804228a3/c.html (Xinhua)]'
+  line: 21
+  raw: '''''''Disasters and accidents'''''''
+- name: Health and environment
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 28
+    raw: '*[[2026 Ebola epidemic]], [[Ebola in Nigeria]]'
+    text: 2026 Ebola epidemic, Ebola in Nigeria
+    links:
+    - surface: 2026 Ebola epidemic
+      target: 2026 Ebola epidemic
+      red_link: null
+      raw: '[[2026 Ebola epidemic]]'
+    - surface: Ebola in Nigeria
+      target: Ebola in Nigeria
+      red_link: null
+      raw: '[[Ebola in Nigeria]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 29
+    raw: '**The [[Nigeria]]n [[Government of Nigeria|government]] declares the country [[Ebola fever|Ebola]]-free after its only confirmed patient was [[Medical evacuation|medically evacuated]] to [[Switzerland]] in October. [https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection (Al Jazeera)] [https://allafrica.com/stories/202612070242.html (AllAfrica)]'
+    text: The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.
+    links:
+    - surface: Nigeria
+      target: Nigeria
+      red_link: null
+      raw: '[[Nigeria]]'
+    - surface: government
+      target: Government of Nigeria
+      red_link: null
+      raw: '[[Government of Nigeria|government]]'
+    - surface: Ebola
+      target: Ebola fever
+      red_link: null
+      raw: '[[Ebola fever|Ebola]]'
+    - surface: medically evacuated
+      target: Medical evacuation
+      red_link: null
+      raw: '[[Medical evacuation|medically evacuated]]'
+    - surface: Switzerland
+      target: Switzerland
+      red_link: null
+      raw: '[[Switzerland]]'
+    citations:
+    - url: https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection (Al Jazeera)]'
+    - url: https://allafrica.com/stories/202612070242.html
+      display: (AllAfrica)
+      publisher: AllAfrica
+      via: null
+      language: null
+      raw: '[https://allafrica.com/stories/202612070242.html (AllAfrica)]'
+  line: 27
+  raw: '''''''Health and environment'''''''
+- name: International relations
+  links: []
+  citations: []
+  entries:
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 32
+    raw: '*Nine suspected [[India]]n [[unmanned aerial vehicle]]s violate [[airspace|Bangladeshi airspace]] before retreating following [[Bangladesh Air Force]] countermeasures. [https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386 (''''The Daily Star'''')]'
+    text: Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.
+    links:
+    - surface: India
+      target: India
+      red_link: null
+      raw: '[[India]]'
+    - surface: unmanned aerial vehicle
+      target: unmanned aerial vehicle
+      red_link: null
+      raw: '[[unmanned aerial vehicle]]'
+    - surface: Bangladeshi airspace
+      target: airspace
+      red_link: null
+      raw: '[[airspace|Bangladeshi airspace]]'
+    - surface: Bangladesh Air Force
+      target: Bangladesh Air Force
+      red_link: null
+      raw: '[[Bangladesh Air Force]]'
+    citations:
+    - url: https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386
+      display: (The Daily Star)
+      publisher: The Daily Star
+      via: null
+      language: null
+      raw: '[https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386 (''''The Daily Star'''')]'
+  line: 31
+  raw: '''''''International relations'''''''
+- name: Law and crime
+  links: []
+  citations: []
+  entries:
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 35
+    raw: '*Seven people are killed, including four children, and another is injured in an [[arson attack]] at a [[Population transfer|resettlement]] area in [[Mabalacat]], [[Pampanga]], [[Philippines]]. [https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/ (''''Philippine Daily Inquirer'''')]'
+    text: Seven people are killed, including four children, and another is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.
+    links:
+    - surface: arson attack
+      target: arson attack
+      red_link: null
+      raw: '[[arson attack]]'
+    - surface: resettlement
+      target: Population transfer
+      red_link: null
+      raw: '[[Population transfer|resettlement]]'
+    - surface: Mabalacat
+      target: Mabalacat
+      red_link: null
+      raw: '[[Mabalacat]]'
+    - surface: Pampanga
+      target: Pampanga
+      red_link: null
+      raw: '[[Pampanga]]'
+    - surface: Philippines
+      target: Philippines
+      red_link: null
+      raw: '[[Philippines]]'
+    citations:
+    - url: https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/
+      display: (Philippine Daily Inquirer)
+      publisher: Philippine Daily Inquirer
+      via: null
+      language: null
+      raw: '[https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/ (''''Philippine Daily Inquirer'''')]'
+  line: 34
+  raw: '''''''Law and crime'''''''
+- name: Politics and elections
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 38
+    raw: '*[[2026 Northern Cypriot parliamentary election]]'
+    text: 2026 Northern Cypriot parliamentary election
+    links:
+    - surface: 2026 Northern Cypriot parliamentary election
+      target: 2026 Northern Cypriot parliamentary election
+      red_link: null
+      raw: '[[2026 Northern Cypriot parliamentary election]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 39
+    raw: '**Results from yesterday''s election in [[Northern Cyprus]] indicate that the [[Republican Turkish Party]] won 25 out of 50 seats, falling one seat short of a [[Plurality block voting|majority]]. The [[National Unity Party (Northern Cyprus)|National Unity Party]] goes into [[Opposition (politics)|opposition]] with 18 seats. [https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election (AFP via France 24)]'
+    text: Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.
+    links:
+    - surface: Northern Cyprus
+      target: Northern Cyprus
+      red_link: null
+      raw: '[[Northern Cyprus]]'
+    - surface: Republican Turkish Party
+      target: Republican Turkish Party
+      red_link: null
+      raw: '[[Republican Turkish Party]]'
+    - surface: majority
+      target: Plurality block voting
+      red_link: null
+      raw: '[[Plurality block voting|majority]]'
+    - surface: National Unity Party
+      target: National Unity Party (Northern Cyprus)
+      red_link: null
+      raw: '[[National Unity Party (Northern Cyprus)|National Unity Party]]'
+    - surface: opposition
+      target: Opposition (politics)
+      red_link: null
+      raw: '[[Opposition (politics)|opposition]]'
+    citations:
+    - url: https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election
+      display: (AFP via France 24)
+      publisher: AFP
+      via: France 24
+      language: null
+      raw: '[https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election (AFP via France 24)]'
+  line: 37
+  raw: '''''''Politics and elections'''''''
+- name: Science and technology
+  links: []
+  citations: []
+  entries:
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path: &id001
+    - 1
+    parent_path: null
+    line: 42
+    raw: '*[[Science and technology in Brazil|Brazilian researchers]] publish a study in ''''[[Current Biology]]'''' identifying what they describe as the world''s largest [[Tropical marine climate|tropical marine]] forest, an underwater [[ecosystem]] covering at least {{convert|14500|sqkm|sqmi}} off the coasts of [[Bahia]] and [[Espírito Santo]], [[Brazil]]. [https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/ (Reuters)]'
+    text: Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least {{convert|14500|sqkm|sqmi}} off the coasts of Bahia and Espírito Santo, Brazil.
+    links:
+    - surface: Brazilian researchers
+      target: Science and technology in Brazil
+      red_link: null
+      raw: '[[Science and technology in Brazil|Brazilian researchers]]'
+    - surface: Current Biology
+      target: Current Biology
+      red_link: null
+      raw: '[[Current Biology]]'
+    - surface: tropical marine
+      target: Tropical marine climate
+      red_link: null
+      raw: '[[Tropical marine climate|tropical marine]]'
+    - surface: ecosystem
+      target: ecosystem
+      red_link: null
+      raw: '[[ecosystem]]'
+    - surface: Bahia
+      target: Bahia
+      red_link: null
+      raw: '[[Bahia]]'
+    - surface: Espírito Santo
+      target: Espírito Santo
+      red_link: null
+      raw: '[[Espírito Santo]]'
+    - surface: Brazil
+      target: Brazil
+      red_link: null
+      raw: '[[Brazil]]'
+    citations:
+    - url: https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/ (Reuters)]'
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 2
+    parent_path: null
+    line: 43
+    raw: '*[[NASA]] releases the first science images taken by the [[Nancy Grace Roman Space Telescope]]. [https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope (Al Jazeera)] [https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images (Space.com)]'
+    text: NASA releases the first science images taken by the Nancy Grace Roman Space Telescope.
+    links:
+    - surface: NASA
+      target: NASA
+      red_link: null
+      raw: '[[NASA]]'
+    - surface: Nancy Grace Roman Space Telescope
+      target: Nancy Grace Roman Space Telescope
+      red_link: null
+      raw: '[[Nancy Grace Roman Space Telescope]]'
+    citations:
+    - url: https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope (Al Jazeera)]'
+    - url: https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images
+      display: (Space.com)
+      publisher: Space.com
+      via: null
+      language: null
+      raw: '[https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images (Space.com)]'
+  line: 41
+  raw: '''''''Science and technology'''''''
+warnings:
+- code: UNSUPPORTED_CONTENT
+  date: '2026-12-07'
+  source_page: Portal:Current events/2026 December 7
+  revision_id: 1390262771
+  source_sha256: c383d04ddcd53bedb88f98b274e6e124246e208d0563379cf3b291925ba2cba2
+  category: null
+  source_path: null
+  line: 1
+  raw: '{{Current events|year=2026|month=12|day=7|top=yes}}'
+  interpretation: null
+  message: Unrecognized structural content retained in warning
+  resolution: null
+- code: UNSUPPORTED_CONTENT
+  date: '2026-12-07'
+  source_page: Portal:Current events/2026 December 7
+  revision_id: 1390262771
+  source_sha256: c383d04ddcd53bedb88f98b274e6e124246e208d0563379cf3b291925ba2cba2
+  category: Science and technology
+  source_path: null
+  line: 46
+  raw: '{{Current events|year=2026|month=12|day=7|bottom=yes}}'
+  interpretation: null
+  message: Unrecognized structural content retained in warning
+  resolution: null
+- code: INLINE_TEMPLATE
+  date: '2026-12-07'
+  source_page: Portal:Current events/2026 December 7
+  revision_id: 1390262771
+  source_sha256: c383d04ddcd53bedb88f98b274e6e124246e208d0563379cf3b291925ba2cba2
+  category: Science and technology
+  source_path: *id001
+  line: 42
+  raw: '*[[Science and technology in Brazil|Brazilian researchers]] publish a study in ''''[[Current Biology]]'''' identifying what they describe as the world''s largest [[Tropical marine climate|tropical marine]] forest, an underwater [[ecosystem]] covering at least {{convert|14500|sqkm|sqmi}} off the coasts of [[Bahia]] and [[Espírito Santo]], [[Brazil]]. [https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/ (Reuters)]'
+  interpretation: event
+  message: Unknown or malformed markup retained verbatim
+  resolution: null
