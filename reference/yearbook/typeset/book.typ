@@ -650,12 +650,20 @@
         ..data.notices.map(n => (text(font: mono, size: 6.6pt, n.code.replace("_", "_\u{200B}")), text(font: sans, size: 7.4pt, weight: "semibold", str(n.count)))).flatten())
     ]
 
-    #runin[Unclassified passage]One pasted passage on #pretty-date(data.fragments.first().date) contains malformed structure. Its #data.fragments.len() fragments are not counted as entries or assigned a category, and are reproduced here as source evidence:
-    #for f in data.fragments [
-      #block(width: 100%, inset: (left: 8pt, y: 2pt), stroke: (left: 0.6pt + hair))[#text(font: sans, size: 6.4pt, fill: muted)[Source line #f.line] \ #text(font: mono, size: 6.4pt, f.raw)]
+    #if data.fragments.len() > 0 [
+      #runin[Unclassified source]#plural(data.fragments.len(), "source fragment has", "source fragments have") malformed or unsupported structure. They are not counted as entries or assigned a category, and are reproduced here as source evidence:
+      #for f in data.fragments [
+        #block(width: 100%, inset: (left: 8pt, y: 2pt), stroke: (left: 0.6pt + hair))[#text(font: sans, size: 6.4pt, fill: muted)[#pretty-date(f.date), source line #f.line] \ #text(font: mono, size: 6.4pt, f.raw)]
+      ]
     ]
 
-    #runin[Empty marker]A literal empty bullet on 5 July is kept in the database as an empty marker of unknown role. It is not an entry and is omitted from the chronicle and index.
+    #if meta.empty_markers > 0 [
+      #runin[Empty markers]#plural(meta.empty_markers, "literal empty bullet is", "literal empty bullets are") kept in the database as empty markers of unknown role. They are not entries and are omitted from the chronicle and index.
+    ]
+
+    #if meta.edition == 2 [
+      #runin[Second edition]Wiki template markup left in the captured text is rendered as plain text. The database records each change beside the earlier wording.
+    ]
 
     #runin[Typography]Straight quotation marks are printed as curly quotation marks, using their position in the text; an apostrophe-like mark in a name may therefore appear as ’. Invisible direction and spacing marks are omitted. All other characters, including original dashes, accents and non-Latin script, are printed as captured.
 
@@ -669,6 +677,7 @@
 #heading(level: 1, "Editorial Notes and Checks")
 #{
   title-block([Editorial Notes and Checks], eyebrow: [Reference], dek: [Entries researched for this edition. Each finding concerns only its stated scope; access failures do not establish that a claim is false.])
+  if data.notes.len() == 0 [No entry in this volume carries a separate editorial note.]
   context {
     let pages = (:)
     for m in query(<ev>) { pages.insert(str(m.value), m.location().page()) }

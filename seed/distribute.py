@@ -24,7 +24,7 @@ from pathlib import Path
 
 import yaml
 
-from seed import annual_access
+from seed import annual_access, annual_edition2
 from seed.plaintext import entry_text, plain
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -97,7 +97,7 @@ def _resolve_published(year, path, start, end):
     from seed import annual_archive as annual, sqlite_archive
     conn = annual.connect(path, readonly=True)
     try:
-        edition = f"archive-{year}-v1"
+        edition = f"archive-{year}-v{annual_edition2.edition(conn)}"
         for (day,) in conn.execute("SELECT date FROM day_ingestions ORDER BY date").fetchall():
             if (start and day < start) or (end and day > end):
                 continue

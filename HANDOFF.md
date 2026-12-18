@@ -8,7 +8,7 @@ Current state and next work. Durable rules are in `AGENTS.md`; the plan is in
 
 | Years | Form |
 |---|---|
-| 2009-2025 | Published annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
+| 2009-2025 | Second annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
 | 2002-2008 | Daily legacy seeds; exact wikitext cached for every dated revision |
 | 2026 | Daily seeds, written by the daily workflow; see Phase 1 |
 | 2000 | Parked per-day SQLite experiment (10 days) |
@@ -38,6 +38,17 @@ the year to close.
   then starts the site workflow.
 - Phase 5: `tools/mcp_server/`.
 
+## Second editions and PDFs (2026-12-18)
+
+- Maintainer chose second editions for all 17 years. 1,502 entries corrected;
+  `seed/annual_edition2.py`, `reference/schema/ANNUAL_EDITION2.md`.
+  First editions: git history and the existing `-v1` releases.
+- `book/2025` is repinned to the second edition (one excluded entry changed).
+- Next: publish `archive-<year>-v2` releases.
+- Then: a PDF per year from `reference/yearbook/typeset` (generalised from
+  2025, not yet compiled). Needs Source Serif 4 and Source Sans 3 OTF files;
+  maintainer asked whether to download them.
+
 ## Known issues
 
 - `seed/wikipedia.py` is pinned by the published editions and, for modern
@@ -51,6 +62,8 @@ the year to close.
 
 ## Last verified
 
+- 2026-12-18 local: 108 tests OK; all 17 upgrades verified their first and
+  second editions; recovery exports built; distribution build/check 0 problems.
 - 2026-12-18 local: 103 tests OK.
 - CI run 50392661008 (38d3d12a): verify passed.
 - Site run 50392660912: deployed; llms.txt, latest-7d.md and a day file returned 200.

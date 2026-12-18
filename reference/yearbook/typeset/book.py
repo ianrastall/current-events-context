@@ -94,6 +94,7 @@ class Archive:
         q = lambda sql, *a: [dict(r) for r in conn.execute(sql, a)]
         self.meta = {r['key']: r['value'] for r in q('SELECT key, value FROM archive_metadata ORDER BY key')}
         self.year = int(self.meta['year'])
+        self.edition = 2 if q("SELECT 1 FROM sqlite_master WHERE name='edition_corrections'") else 1
         self.entries = q('SELECT e.*, c.name AS category FROM extraction_entries e '
                          'JOIN extraction_categories c ON c.date=e.date AND c.ord=e.category_ord '
                          'ORDER BY e.date, e.category_ord, e.ord')
@@ -282,6 +283,7 @@ def build_data(archive, edition_date, sample=None):
             'structural': len(archive.entries),
             'citations': sum(len(v) for v in archive.citations.values()),
             'publishers': len(publishers), 'subjects': len(index),
+            'empty_markers': archive.notices.get('SOURCE_EMPTY_MARKER', 0), 'edition': archive.edition,
             'stories': len(story_days), 'uncited': sum(1 for e in events if not archive.citations[(e['date'], e['category_ord'], e['ord'])]),
         },
         'categories': [{'key': k, 'name': CATEGORY_NAMES[k], 'count': year_cats[k]} for k in CATEGORY_NAMES if year_cats[k]],

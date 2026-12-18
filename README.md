@@ -124,8 +124,13 @@ For new editions selecting annual-series-1.3, the
 also permits uncited assertions without separate evidence. They remain
 explicitly unverified, with exact source identity and research status recorded.
 This does not imply that a search was exhaustive or that the assertion is false.
-Use `python -m seed.annual_continuations` to verify/render all annual profiles;
-published editions retain their original implementation and review states.
+Use `python -m seed.annual_edition2 verify <year>/<year>.sqlite` (or `render`)
+for any annual edition. It dispatches to the profile each first edition pinned.
+
+The 2009-2025 files are [second editions](reference/schema/ANNUAL_EDITION2.md)
+(2026-12-18): wiki template markup in entry text is rendered as plain text, and
+every change is recorded in the database. First editions remain in git history
+and in the `archive-<year>-v1` releases.
 
 The Markdown contains the whole year's events, month/day navigation, topic
 context, original citations and pinned revisions. Eight cited editorial accounts
@@ -196,7 +201,7 @@ current and earlier editions; the 2024/2025 implementations remain frozen.
 
 Tagged [2024](https://github.com/ianrastall/current-events-context/releases/tag/archive-2024-v1)
 and [2025](https://github.com/ianrastall/current-events-context/releases/tag/archive-2025-v1)
-releases distribute the committed pairs with SHA-256 checksums.
+releases hold the first-edition pairs with SHA-256 checksums.
 
 ```powershell
 python -m seed.annual_series verify 2023/2023.sqlite

@@ -67,8 +67,12 @@ replace embedded implementation snapshots. New editorial research and changed
 extraction require an explicit successor edition/migration. Current published
 years and remaining work belong in `HANDOFF.md`.
 
-Use `seed.annual_continuations` to verify/render annual editions. It dispatches each
+Use `seed.annual_edition2` to verify/render annual editions. For a second
+edition it recovers and verifies the first edition, then checks the recorded
+text corrections. It calls `seed.annual_continuations`, which dispatches each
 pinned profile, including the frozen 2024/2025 implementations.
+`seed/plaintext.py` is embedded in the second editions: do not change it;
+later rendering rules go in a new, separately versioned module.
 It delegates unprofiled editions to their frozen original implementation.
 An explicit profile records its implementation/override snapshots and selects
 its deterministic interpretation during full replay. Do not invoke the frozen

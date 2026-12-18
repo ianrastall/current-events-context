@@ -24,7 +24,8 @@ used; GDELT is not distributed.
 - `id` is `<date>-<category index>-<entry index>`, matching the annual
   Markdown anchors. Permanent once `settled`; may change while `provisional`.
 - `text` is the source wording. No correction or model output. Markup that
-  extraction retains is rendered to plain text (`seed/plaintext.py`):
+  extraction retains is rendered to plain text (`seed/plaintext.py`, frozen
+  because second annual editions embed it):
   templates show their own arguments without unit conversion or live
   expansion, and maintenance tags and comments are dropped. Entries that use
   templates are projected again from the retained source line, because the
