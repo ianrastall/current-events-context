@@ -426,3 +426,6 @@ FodyWeavers.xsd
 /[0-9][0-9][0-9][0-9]/*.sqlite-journal
 /[0-9][0-9][0-9][0-9]/*.sqlite-wal
 /[0-9][0-9][0-9][0-9]/*.sqlite-shm
+
+# MCP server virtual environment
+/tools/mcp_server/.venv/
