@@ -23,7 +23,13 @@ used; GDELT is not distributed.
   (outermost first). `parent_id` is the nearest ancestor event, else null.
 - `id` is `<date>-<category index>-<entry index>`, matching the annual
   Markdown anchors. Permanent once `settled`; may change while `provisional`.
-- `text` is the source wording. No correction or model output.
+- `text` is the source wording. No correction or model output. Markup that
+  extraction retains is rendered to plain text (`seed/plaintext.py`):
+  templates show their own arguments without unit conversion or live
+  expansion, and maintenance tags and comments are dropped. Entries that use
+  templates are projected again from the retained source line, because the
+  pinned extractor erases templates inside link labels and italics. A bullet
+  with no text left is not a record.
 - Fixed key order, absent values `null` or `[]`, UTF-8, LF, ordered by date
   then source position.
 - Unclassified entries, orphan topics and warnings are not records; per-date

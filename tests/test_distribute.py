@@ -12,6 +12,7 @@ from jsonschema import Draft202012Validator
 
 from seed import distribute, layout, recapture
 from seed.extract import extract, fingerprint
+from seed.plaintext import entry_text, plain
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = """'''Conflicts'''
@@ -125,6 +126,41 @@ class Layout(unittest.TestCase):
     def test_ordinary_pages_are_unchanged(self):
         source = sample()["source_page"]
         self.assertEqual(layout.extract_current(RAW, date="2030-01-01", source=source), sample())
+
+
+class Plaintext(unittest.TestCase):
+    CASES = {
+        "The Guardian{{'}}s page": "The Guardian's page",
+        "at {{conv|45.7|C|F}}.": "at 45.7 \u00b0C.",
+        "over {{convert|1.91|e6km2|sqmi}}": "over 1.91 million km2",
+        "the {{Interlanguage link|Kumamoto court|ja|\u718a\u672c}} orders": "the Kumamoto court orders",
+        "of {{CNY|link=yes|18.2 billion}}": "of CN\u00a518.2 billion",
+        "the {{HMS|Astute|S119|6}} sails": "the HMS Astute (S119) sails",
+        "worth {{FXConvert|NZL|{{#expr:5000000}}|cursign=NZ$}}": "worth NZ$5000000",
+        "A {{M|w|5.4}} quake": "A Mw 5.4 quake",
+        "within {{convert|400|nmi|km|abbr=on}} of": "within 400 nmi of",
+        "{{convert|4|to|6|ft|m}} waves": "4 to 6 ft waves",
+        "Sinks {{ship|IRIS|Dena}} near {{USS|Spruance|DDG-111|6}}.": "Sinks IRIS Dena near USS Spruance (DDG-111).",
+        "Reported. {{Dead link|date=July 2019|bot=X}}": "Reported.",
+        "[[Era|{{Nihongo|[[Reiwa]]|x}}]] begins": "Reiwa (x) begins",
+        "Early reports <!-- unterminated": "Early reports",
+        "The [[Nobel Peace Prize]; awarded": "The Nobel Peace Prize]; awarded",
+        "Costs {{\u20ac|12 billion}} and {{unheard of|kept words}}": "Costs \u20ac12 billion and kept words",
+        "Plain text ( ) stays  as is": "Plain text ( ) stays  as is",
+    }
+
+    def test_cases(self):
+        for source, expected in self.CASES.items():
+            self.assertEqual(plain(source), expected, source)
+        self.assertIsNone(plain(None))
+
+    def test_templates_inside_link_labels_are_kept(self):
+        raw = ("**China is a [[Currency manipulator|{{nowrap|currency manipulator}}]] with "
+               "[[Pound sterling|{{GBP}}]]10 billion near ''{{USS|Spruance}}''. [https://example.org/a (AP)]")
+        entry = {"raw": raw, "text": "China is a with 10 billion near.", "links": []}
+        text, links = entry_text(entry)
+        self.assertEqual(text, "China is a currency manipulator with \u00a310 billion near USS Spruance.")
+        self.assertEqual([x["text"] for x in links], ["currency manipulator", "\u00a3"])
 
 
 if __name__ == "__main__":

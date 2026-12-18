@@ -25,6 +25,7 @@ from pathlib import Path
 import yaml
 
 from seed import annual_access
+from seed.plaintext import entry_text, plain
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://ianrastall.github.io/current-events-context/"
@@ -113,6 +114,7 @@ def records(doc, status, edition):
     day = doc["date"]
     page = doc["source_page"]
     source = {"page": page["page"], "revision_id": page["revision_id"], "sha256": page["source_sha256"]}
+    wikitext = page.get("source_mode", "wikitext") == "wikitext"
     out = []
     for ci, category in enumerate(doc["categories"]):
         by_path = {tuple(e["source_path"]): (i, e) for i, e in enumerate(category["entries"])}
@@ -124,16 +126,19 @@ def records(doc, status, edition):
             while parent is not None:
                 index, node = by_path[tuple(parent)]
                 if node["role"] == "topic":
-                    context.insert(0, node["text"].rstrip(":"))
+                    context.insert(0, entry_text(node, wikitext=wikitext)[0].rstrip(":"))
                 elif node["role"] == "event" and parent_id is None:
                     parent_id = f"{day}-{ci}-{index}"
                 parent = node["parent_path"]
+            text, links = entry_text(entry, wikitext=wikitext)
+            if not text:
+                continue  # a bullet holding only a comment or maintenance tag
             out.append({
-                "id": f"{day}-{ci}-{ei}", "date": day, "category": category["name"],
-                "context": context, "text": entry["text"], "parent_id": parent_id,
-                "citations": [{"publisher": c.get("publisher"), "url": c["url"]}
+                "id": f"{day}-{ci}-{ei}", "date": day, "category": plain(category["name"]),
+                "context": context, "text": text, "parent_id": parent_id,
+                "citations": [{"publisher": plain(c.get("publisher")) or None, "url": c["url"]}
                               for c in entry["citations"] if c.get("url")],
-                "links": [{"text": x["surface"], "target": x["target"]} for x in entry["links"]],
+                "links": links,
                 "source": source, "status": status, "edition": edition})
     return out
 
@@ -486,6 +491,8 @@ def check(out, *, root=ROOT, base_url=BASE_URL):
                 if record["id"] in ids:
                     problems.append(f"duplicate id {record['id']}")
                 ids.add(record["id"])
+                if any(mark in part for part in [record["text"], *record["context"]] for mark in ("{{", "}}", "[[", "<!--")):
+                    problems.append(f"{record['id']}: leftover markup")
                 per_day[record["date"]] += 1
                 count += 1
         if count != expected:
