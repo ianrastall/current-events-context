@@ -1,6 +1,7 @@
 # ROADMAP: consumer distribution layer
 
-Status: approved plan, not yet implemented. Written 2026-12-18.
+Status: Phases 0-5 implemented 2026-12-18; see `HANDOFF.md` for what has been
+verified. Phase 6 waits for 2026 to close.
 
 This file is the working plan for making the archive usable by people and
 their LLMs. It is written so a fresh session can pick up any phase without
@@ -281,8 +282,8 @@ and `python -m seed.distribute check dist/site`.
 
 ### Phase 5: MCP server (optional, high value for LLM users)
 
-`tools/mcp/server.py`, stdio transport, official `mcp` Python SDK, pinned
-in a separate `tools/mcp/requirements.txt` so the core pipeline stays lean.
+`tools/mcp_server/server.py`, stdio transport, official `mcp` Python SDK, pinned
+in a separate `tools/mcp_server/requirements.txt` so the core pipeline stays lean.
 
 - Tools: `recent_events(days=7)`, `get_day(date)`, `get_range(start, end)`,
   `search_events(query, start=None, end=None, limit=50)`.

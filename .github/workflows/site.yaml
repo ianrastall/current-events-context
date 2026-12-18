@@ -1,0 +1,86 @@
+name: Publish distribution site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'seed/**'
+      - 'provisional/captures/**'
+      - 'reference/sources/**'
+      - 'reference/schema/consumer-event.schema.json'
+      - '20[0-9][0-9]/**'
+      - '.github/workflows/site.yaml'
+  workflow_dispatch:
+  schedule:
+    # Monthly refresh of the downloadable bundle.
+    - cron: '41 4 2 * *'
+
+concurrency:
+  group: distribution-site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m seed.distribute build
+      - run: python -m seed.distribute check
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/site
+      - name: Package data bundle
+        run: |
+          mkdir -p dist/release
+          cat dist/site/data/events-*.jsonl > dist/release/events-all.jsonl
+          cp dist/events.sqlite dist/release/
+          (cd dist/release && sha256sum events.sqlite events-all.jsonl > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: consumer-bundle
+          path: dist/release
+          retention-days: 7
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  release:
+    # Manual and monthly runs only, so ordinary pushes do not churn the release.
+    if: github.event_name != 'push'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: consumer-bundle
+          path: bundle
+      - name: Replace consumer-latest assets
+        run: |
+          gh release view consumer-latest >/dev/null 2>&1 || gh release create consumer-latest --latest=false \
+            --title "Consumer data bundle (rolling)" \
+            --notes "All distributed events as SQLite (full-text search) and JSON Lines, rebuilt from main. Wikipedia text, CC BY-SA 4.0. Verify with SHA256SUMS."
+          gh release upload consumer-latest bundle/events.sqlite bundle/events-all.jsonl bundle/SHA256SUMS --clobber

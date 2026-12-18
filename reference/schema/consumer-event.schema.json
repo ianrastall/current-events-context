@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ce-event-1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "date", "category", "context", "text", "parent_id", "citations", "links", "source", "status", "edition"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d+-\\d+$"},
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "category": {"type": ["string", "null"]},
+    "context": {"type": "array", "items": {"type": "string"}},
+    "text": {"type": "string"},
+    "parent_id": {"type": ["string", "null"]},
+    "citations": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["publisher", "url"], "properties": {"publisher": {"type": ["string", "null"]}, "url": {"type": "string"}}}},
+    "links": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["text", "target"], "properties": {"text": {"type": "string"}, "target": {"type": "string"}}}},
+    "source": {"type": "object", "additionalProperties": false, "required": ["page", "revision_id", "sha256"], "properties": {"page": {"type": "string"}, "revision_id": {"type": ["integer", "null"]}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}},
+    "status": {"enum": ["settled", "provisional"]},
+    "edition": {"type": ["string", "null"]}
+  }
+}

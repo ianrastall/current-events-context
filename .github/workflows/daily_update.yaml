@@ -16,6 +16,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   update:
@@ -88,6 +89,16 @@ jobs:
           echo "Failed to generate data for $TARGET_DATE after 2 attempts." >&2
           exit 1
 
+      - name: Recapture settled days (D+7)
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -uo pipefail
+          status=0
+          python -m seed.recapture > "$RUNNER_TEMP/settled-paths.txt" || status=$?
+          cat "$RUNNER_TEMP/settled-paths.txt"
+          exit $status
+
       - name: Commit and Push
         shell: bash
         env:
@@ -114,6 +125,9 @@ jobs:
               raise ValueError('Missing capture provenance')
           subprocess.run(['git', 'add', '--', *map(str, paths)], check=True)
           PY
+          if [[ -s "$RUNNER_TEMP/settled-paths.txt" ]]; then
+            xargs -d '\n' git add -- < "$RUNNER_TEMP/settled-paths.txt"
+          fi
           if git diff --staged --quiet; then
             echo "No changes for $TARGET_DATE. Skipping commit."
             exit 0
@@ -135,3 +149,9 @@ jobs:
 
           echo "Failed to push after 3 attempts." >&2
           exit 1
+
+      # Pushes made with GITHUB_TOKEN do not start workflows, so ask for one.
+      - name: Publish distribution site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site.yaml --ref main

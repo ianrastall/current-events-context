@@ -61,7 +61,8 @@ def candidate(day, *, overrides=None):
     doc = seed_doc(day)
     meta, raw = cached_input(day, doc)
     identity = {k: meta[k] for k in ("page", "revision_id", "revision_timestamp", "source_mode", "source_sha256")}
-    result = extract(raw.decode("utf-8"), date=day, source=identity, overrides=overrides)
+    from seed.layout import extract_current
+    result = extract_current(raw.decode("utf-8"), date=day, source=identity, overrides=overrides)
     if "gdelt" in doc:
         result["gdelt"] = copy.deepcopy(doc["gdelt"])
     extraction_validator().validate(result)
@@ -195,7 +196,8 @@ def run_reparse(args):
             if lines != sorted(lines) or any([e["line"] for e in c["entries"]] != sorted(e["line"] for e in c["entries"]) for c in result["categories"]):
                 raise ValueError(f"Source ordering mismatch for {day}")
         if meta["source_mode"] == "wikitext":
-            relevant, offset, _ = body(payload.decode("utf-8"), day)
+            from seed.layout import view
+            relevant, offset, _ = body(view(payload.decode("utf-8")), day)
             bullets = sum(bool(re.match(r"^\s*[*:]+", line)) for line in relevant.splitlines())
             represented = len(entries) + sum(bool(re.match(r"^\s*[*:]+", c.get("raw", ""))) for c in result["categories"])
             if bullets != represented and not result["warnings"]:

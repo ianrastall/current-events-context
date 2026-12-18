@@ -5,6 +5,31 @@ chronicles and LLM context. Source extraction and researched interpretation
 have separate provenance. The collection does not claim exhaustive or
 guaranteed impartial news coverage.
 
+## Use with an LLM
+
+Give your model one of these addresses, or download the file and attach it:
+
+| Address | Contents |
+|---|---|
+| [latest-7d.md](https://ianrastall.github.io/current-events-context/latest-7d.md) | Last 7 days |
+| [latest-30d.md](https://ianrastall.github.io/current-events-context/latest-30d.md) | Last 30 days |
+| [llms.txt](https://ianrastall.github.io/current-events-context/llms.txt) | Index of every month, year and data file |
+
+One day with citation links: `https://ianrastall.github.io/current-events-context/days/2025/03/2025-03-04.md`.
+
+Example prompt: "Read https://ianrastall.github.io/current-events-context/latest-30d.md, then answer using it for events
+after your training data. Say when something is not covered."
+
+Daily digest: [Atom](https://ianrastall.github.io/current-events-context/feed.xml) or [JSON Feed](https://ianrastall.github.io/current-events-context/feed.json). Programs can
+use the JSON Lines files or the [SQLite bundle](https://github.com/ianrastall/current-events-context/releases/tag/consumer-latest).
+MCP clients can query the archive directly with the
+[current-events server](tools/mcp_server/README.md).
+
+The text is Wikipedia's (CC BY-SA 4.0), selected by its editors and not
+independently verified. Contract: [DISTRIBUTION.md](reference/schema/DISTRIBUTION.md).
+
+## Repository layout
+
 | Path | Purpose |
 |---|---|
 | `<YYYY>/<YYYY>.sqlite` and `<YYYY>/<YYYY>.md` | Annual preservation database and readable chronicle |
@@ -294,5 +319,5 @@ Unchanged January 2-3 and 5-7 preserve published reviewed status. January 1,
 January 16-31 await research. A monthly summary should be generated only
 from completed daily inputs, with related developments deduplicated.
 
-The archive is offered under the repository's license; cached Wikipedia
-source material retains its CC BY-SA attribution obligations.
+Code is offered under the repository's license. Wikipedia text, including
+cached sources and everything on the distribution site, is CC BY-SA 4.0.

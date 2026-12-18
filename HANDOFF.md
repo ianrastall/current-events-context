@@ -22,9 +22,34 @@ Current state and next work. Durable rules are in `AGENTS.md`; the plan is in
 
 ## Progress
 
-- Phase 0: done.
+Roadmap Phases 0-5 are implemented. Phase 6 (2026 annual edition) waits for
+the year to close.
+
+- Phase 1: every 2026 day through 12-17 has an exact cached source. The 73
+  unpinned days were captured at current revisions; their original capture
+  cannot be recovered. 2026-10-11, 11-07 and 12-01 were collected.
+  `reparse --verify`: 351 of 351 days, 7,125 events, 9 unclassified entries,
+  520 warnings, no missing inputs, no zero-event days.
+- Phase 2: `seed/distribute.py`; full build 6,560 days, 100,631 events, no
+  gaps, `check` 0 problems (site about 281 MB, SQLite about 91 MB, under three
+  minutes). 2009-2025 counts match the annual editions.
+- Phase 3: GitHub Pages enabled (Actions), `.github/workflows/site.yaml`.
+- Phase 4: daily workflow recaptures days 7-10 old (`seed/recapture.py`) and
+  then starts the site workflow.
+- Phase 5: `tools/mcp_server/`.
+
+## Known issues
+
+- `seed/wikipedia.py` is pinned by the published editions and, for modern
+  dates, falls back to the monthly page when the daily page fetch fails or
+  parses empty, which yields flat unpinned output. `seed/layout.py` recovers
+  the known case (content below an empty template, seen on 2026-10-11).
+  A transient fetch failure can still trigger the fallback.
+- GDELT returned 429 during the 10-11 collection; that day has no GDELT block.
+- The settle step has not yet run on GitHub; days before its first run stay
+  `provisional` until the 2026 annual edition.
 
 ## Last verified
 
-- CI run 39821916529: 92 tests and full replay of all 17 annual editions.
-- 2026-12-18 local: `python -m unittest discover -s tests`, 92 tests OK.
+- 2026-12-18 local: 103 tests OK.
+- Pre-change CI: run 39821916529, 92 tests and full replay of 17 editions.

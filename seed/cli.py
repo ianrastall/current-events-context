@@ -31,7 +31,7 @@ from seed.gdelt import build_gdelt_block, fetch_gdelt_articles
 from seed.gitops import commit_paths, current_branch, require_clean_worktree, sync_latest
 from seed.merge import already_saved, build_seed_doc, output_path, save, should_query_gdelt
 from seed.report import RunReport, WorkItem, report_path
-from seed.wikipedia import MonthlyCache, WikiDayResult, fetch_day
+from seed.wikipedia import MonthlyCache, WikiDayResult, fetch_day, fetch_wikitext
 
 USER_AGENT = "current-events-context-seed/1.0 (https://github.com/ianrastall/current-events-context)"
 
@@ -75,6 +75,8 @@ def fetch_and_save_day(
     wiki_result: WikiDayResult | None = fetch_day(
         day.year, day.month, day.day, USER_AGENT, monthly_cache=monthly_cache
     )
+    from seed.layout import recover_daily_page
+    wiki_result = recover_daily_page(day, wiki_result, lambda title: fetch_wikitext(title, USER_AGENT))
     if wiki_result is None:
         return False, "", {"reason": "no wikipedia content (daily + monthly fallback exhausted)"}
 
