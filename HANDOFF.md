@@ -52,4 +52,7 @@ the year to close.
 ## Last verified
 
 - 2026-12-18 local: 103 tests OK.
-- Pre-change CI: run 39821916529, 92 tests and full replay of 17 editions.
+- CI run 50392661008 (38d3d12a): verify passed.
+- Site run 50392660912: deployed; llms.txt, latest-7d.md and a day file returned 200.
+- Run 50393098428: published `consumer-latest`; the MCP store downloaded it and
+  searched through 2026-12-17. Not yet tried from an MCP client.
