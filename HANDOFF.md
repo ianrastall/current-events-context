@@ -1,3 +1,5 @@
+Next work (2026-12-18): see `ROADMAP.md`, the consumer distribution plan. Phase 0 moves this file to history.
+
 Latest status: see the 2010 and 2009 annual preservation passes dated 2026-10-22 at the end of this file. Earlier inspection and repair passes are retained as history.
 
 # HANDOFF: Wikipedia extraction and seed-schema rewrite

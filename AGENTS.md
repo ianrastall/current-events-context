@@ -106,6 +106,21 @@ Monthly summaries and any long-form/deep-research snapshots are synthesis artifa
 
 Never write synthesis content back into an extraction artifact.
 
+### 5. Distribution
+
+The consumer layer (LLM-ready Markdown, `ce-event-1.0` JSON Lines, lean
+SQLite, `llms.txt`, feeds) is derived output built offline from
+`extraction-1.0` documents. `ROADMAP.md` holds the plan and contract until
+`reference/schema/DISTRIBUTION.md` supersedes it.
+
+- Read inputs only through `seed.annual_access`, structured captures or
+  offline reparse candidates. Never fetch from the network and never read
+  legacy flat seeds in the build.
+- Never write back to any input, annual edition or cache.
+- No model-authored or corrected text. Source wording passes through unchanged.
+- Deploy the build to GitHub Pages or release assets; do not commit it to `main`.
+- Label the output CC BY-SA 4.0 with revision attribution, not CC0.
+
 ## Wikipedia extraction invariants
 
 These rules define the target behavior for daily Wikipedia extraction.
