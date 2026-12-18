@@ -131,6 +131,9 @@ The 2009-2025 files are [second editions](reference/schema/ANNUAL_EDITION2.md)
 (2026-12-18): wiki template markup in entry text is rendered as plain text, and
 every change is recorded in the database. First editions remain in git history
 and in the `archive-<year>-v1` releases.
+Editorial reviews are recorded against first-edition wording, so the older
+`seed.yearbook` commands reject reviewed years (2013, 2015, 2019) on the second
+edition; `seed.annual_edition2` handles this.
 
 The Markdown contains the whole year's events, month/day navigation, topic
 context, original citations and pinned revisions. Eight cited editorial accounts

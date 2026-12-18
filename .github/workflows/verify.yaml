@@ -29,7 +29,7 @@ jobs:
                       expected = annual_edition2.render(conn, annual.digest(path.read_bytes()))
                       report = {'verification': 'full replay in pinned renderer',
                                 'year': archive_access.publication(conn)['year'],
-                                'events': yearbook.review_report(conn)['source_events']}
+                                'events': conn.execute("SELECT count(*) FROM event_overview WHERE role='event'").fetchone()[0]}
                   else:
                       annual_edition2.verify(conn)
                       report = yearbook.review_report(conn)
