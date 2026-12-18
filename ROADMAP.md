@@ -158,7 +158,7 @@ from distribution.
 
 ## 5. Decisions needed from the maintainer
 
-Each decision has a default. Phases not listed can proceed without it.
+D1 and D2 were approved on 2026-12-18; D3 and D4 follow their defaults.
 
 - **D1, settle window (blocks Phase 4).** The daily run captures a day about
   two hours after it ends, while the portal page keeps changing for days.

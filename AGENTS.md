@@ -152,6 +152,12 @@ Fetch that exact `oldid` once, cache its raw wikitext, and reparse from the cach
 
 A new capture may query the page current at capture time. Once obtained, record its revision metadata and cache the exact raw payload. Later parser iterations must use that cached payload or the same explicit revision, not current page state.
 
+### Settle window (approved 2026-12-18)
+
+Keep the D+1 capture for freshness, add a separate pinned capture at D+7 without
+overwriting it, and treat a current-year day as `settled` only after the D+7
+capture. Earlier captures are `provisional`.
+
 ### Legacy monthly fallback
 
 The supplied pre-2004 path parses rendered monthly-page HTML and stores a null revision ID. That is a known provenance gap.
