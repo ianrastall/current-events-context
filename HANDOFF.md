@@ -8,8 +8,8 @@ Current state and next work. Durable rules are in `AGENTS.md`; the plan is in
 
 | Years | Form |
 |---|---|
-| 2007-2025 | Second annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
-| 2002-2006 | Daily legacy seeds; exact wikitext cached for every dated revision; 2002 lacks 142 days, 2003 lacks 10 |
+| 2006-2025 | Second annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
+| 2002-2005 | Daily legacy seeds; exact wikitext cached for every dated revision; 2002 lacks 142 days, 2003 lacks 10 |
 | 2026 | Daily seeds, written by the daily workflow; see Phase 1 |
 | 2000 | Parked per-day SQLite experiment (10 days) |
 
@@ -63,7 +63,7 @@ the year to close.
   corrections. Releases `archive-2008-v1` and `archive-2008-v2`.
 - 1,830 duplicate files retired after exact-byte and Git checkpoint checks
   (checkpoint 7de0f83b).
-- Next in this line is 2006. 2002 and 2003 need a policy for their missing
+- Next in this line is 2005. 2002 and 2003 need a policy for their missing
   days before any complete-calendar edition.
 
 ## 2007 edition (2026-12-18)
@@ -77,8 +77,18 @@ the year to close.
 - March 31 and April 1 entries are truncated to the words outside their
   external links (pinned extractor behavior).
 
+## 2006 edition (2026-12-18)
+
+- Same process (`reference/overrides/2006-series.json`, checkpoint fac1c22e):
+  365 days, 3,002 assertions, 144 uncited disclosed as unverified, 285 text
+  corrections, 1,825 files retired. Releases `archive-2006-v1`/`-v2`.
+
 ## Known issues
 
+- The pinned extractor treats an external link's label as citation text, so
+  words the source wrote as link text drop out of the sentence. Seen in eight
+  2006 entries, 2007-03-31/04-01, 2008-02-28 and 2008-11-15; 2009-2025 not
+  surveyed. A fix needs a successor extraction profile.
 - `seed/wikipedia.py` is pinned by the published editions and, for modern
   dates, falls back to the monthly page when the daily page fetch fails or
   parses empty, which yields flat unpinned output. `seed/layout.py` recovers
