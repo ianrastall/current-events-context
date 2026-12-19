@@ -83,6 +83,13 @@ the year to close.
   365 days, 3,002 assertions, 144 uncited disclosed as unverified, 285 text
   corrections, 1,825 files retired. Releases `archive-2006-v1`/`-v2`.
 
+## Daily catch-up (2026-12-18)
+
+- GitHub starts the scheduled job hours late; a start after midnight UTC used
+  to skip a day. `python -m seed.catchup` now selects yesterday plus any day in
+  the past week with no file, skipping published years. One failed date no
+  longer blocks the others; the job still reports it as failed.
+
 ## Known issues
 
 - The pinned extractor treats an external link's label as citation text, so

@@ -38,8 +38,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
-      - name: Resolve Target Date
-        id: target
+      - name: Resolve Target Dates
         shell: bash
         env:
           REQUESTED_DATE: ${{ github.event.inputs.date || '' }}
@@ -47,26 +46,23 @@ jobs:
           set -euo pipefail
 
           if [[ -n "$REQUESTED_DATE" ]]; then
-            target_date="$REQUESTED_DATE"
+            normalized="$(date -u -d "$REQUESTED_DATE" +'%Y-%m-%d')"
+            if [[ "$normalized" != "$REQUESTED_DATE" ]]; then
+              echo "Invalid date: $REQUESTED_DATE (expected YYYY-MM-DD)" >&2
+              exit 1
+            fi
+            echo "$REQUESTED_DATE" > "$RUNNER_TEMP/target-dates.txt"
           else
-            # Scheduled runs process the completed previous UTC day. This keeps
-            # a delayed Actions run from accidentally requesting the next day.
-            target_date="$(date -u -d 'yesterday' +'%Y-%m-%d')"
+            # Yesterday, plus any day of the past week that a late or failed
+            # run left without a file.
+            python -m seed.catchup > "$RUNNER_TEMP/target-dates.txt"
           fi
 
-          normalized="$(date -u -d "$target_date" +'%Y-%m-%d')"
-          if [[ "$normalized" != "$target_date" ]]; then
-            echo "Invalid date: $target_date (expected YYYY-MM-DD)" >&2
-            exit 1
-          fi
-
-          echo "date=$target_date" >> "$GITHUB_OUTPUT"
-          echo "Processing UTC date: $target_date"
+          echo "Processing UTC dates:"
+          cat "$RUNNER_TEMP/target-dates.txt"
 
       - name: Run Script
         shell: bash
-        env:
-          TARGET_DATE: ${{ steps.target.outputs.date }}
         run: |
           set -euo pipefail
 
@@ -75,19 +71,24 @@ jobs:
           # is only a coarse safety net for non-429 failures (network blips,
           # transient runner issues) -- kept short so a persistent outage
           # doesn't turn into an hours-long stuck run.
-          for attempt in 1 2; do
-            if python -m seed date "$TARGET_DATE"; then
-              exit 0
-            fi
+          # One failed date must not stop the others from being saved.
+          : > "$RUNNER_TEMP/collected-dates.txt"
+          : > "$RUNNER_TEMP/failed-dates.txt"
+          while read -r target_date; do
+            for attempt in 1 2; do
+              if python -m seed date "$target_date"; then
+                echo "$target_date" >> "$RUNNER_TEMP/collected-dates.txt"
+                break
+              fi
 
-            if [[ "$attempt" -lt 2 ]]; then
-              echo "Update attempt $attempt failed; retrying in 30s."
-              sleep 30
-            fi
-          done
-
-          echo "Failed to generate data for $TARGET_DATE after 2 attempts." >&2
-          exit 1
+              if [[ "$attempt" -lt 2 ]]; then
+                echo "Update of $target_date failed; retrying in 30s."
+                sleep 30
+              else
+                echo "$target_date" >> "$RUNNER_TEMP/failed-dates.txt"
+              fi
+            done
+          done < "$RUNNER_TEMP/target-dates.txt"
 
       - name: Recapture settled days (D+7)
         continue-on-error: true
@@ -101,39 +102,35 @@ jobs:
 
       - name: Commit and Push
         shell: bash
-        env:
-          TARGET_DATE: ${{ steps.target.outputs.date }}
         run: |
           set -euo pipefail
 
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          year="${TARGET_DATE:0:4}"
-          month="${TARGET_DATE:5:2}"
-          output_file="$year/$month/$TARGET_DATE.yaml"
-
-          git add -- "$output_file"
           # Preserve exact acquisition inputs and structured candidates alongside
-          # the compatibility seed. Stage only this capture's provenance/output.
+          # each compatibility seed. Stage only these captures' provenance/output.
           python - <<'PY'
           import os, subprocess
+          from pathlib import Path
           from seed.source import capture_paths
-          day = os.environ['TARGET_DATE']
-          paths = capture_paths(day)
-          if not paths:
-              raise ValueError('Missing capture provenance')
-          subprocess.run(['git', 'add', '--', *map(str, paths)], check=True)
+          for day in Path(os.environ['RUNNER_TEMP'], 'collected-dates.txt').read_text().split():
+              paths = capture_paths(day)
+              if not paths:
+                  raise ValueError(f'Missing capture provenance for {day}')
+              output = f'{day[:4]}/{day[5:7]}/{day}.yaml'
+              subprocess.run(['git', 'add', '--', output, *map(str, paths)], check=True)
           PY
           if [[ -s "$RUNNER_TEMP/settled-paths.txt" ]]; then
             xargs -d '\n' git add -- < "$RUNNER_TEMP/settled-paths.txt"
           fi
+          dates="$(paste -sd ' ' "$RUNNER_TEMP/collected-dates.txt")"
           if git diff --staged --quiet; then
-            echo "No changes for $TARGET_DATE. Skipping commit."
+            echo "No changes. Skipping commit."
             exit 0
           fi
 
-          git commit -m "Automated daily update for $TARGET_DATE"
+          git commit -m "Automated daily update for ${dates:-settled captures}"
 
           for attempt in 1 2 3; do
             git fetch origin main
@@ -155,3 +152,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run site.yaml --ref main
+
+      - name: Report dates that could not be collected
+        shell: bash
+        run: |
+          if [[ -s "$RUNNER_TEMP/failed-dates.txt" ]]; then
+            echo "::error::Not collected: $(paste -sd ' ' "$RUNNER_TEMP/failed-dates.txt")"
+            exit 1
+          fi
