@@ -313,7 +313,7 @@ Before a parser/schema migration overwrites generated files:
 
 - inspect the working tree for a newer local regenerated corpus;
 - preserve any substantial local regeneration that would be expensive or impossible to reproduce exactly;
-- prefer a dedicated checkpoint/WIP branch or commit when that gives a clean, diffable baseline;
+- prefer a checkpoint commit on `main` when that gives a clean, diffable baseline;
 - do not interpret a preservation commit as approval of that output schema;
 - generate migration candidates in a separate location until verified.
 
@@ -321,8 +321,10 @@ When multiple prior outputs exist, the exact cached source is authoritative. New
 
 ## Git and publication safety
 
-Work on `main` by default. The maintainer works only on `main`; integrate
-existing branch work there rather than leaving completed changes on a side branch.
+**Never work on branches.** All work happens on `main`, committed and pushed to
+`main`. Never create a local or remote branch, a worktree branch or a pull
+request, even as a temporary step, and even where a tool or a default suggests
+one. The maintainer works only on `main`.
 
 The maintainer gives standing permission to commit, pull, push and publish
 GitHub releases as part of completing authorized repository work. Perform these
