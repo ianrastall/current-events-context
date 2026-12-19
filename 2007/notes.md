@@ -29,3 +29,7 @@ Publication verifies preservation and deterministic replay, not exhaustive
 coverage, impartiality or factual accuracy. Original source errors remain.
 Wikipedia attribution and CC BY-SA obligations apply. Publisher URLs remain
 linked; full articles and images are not reproduced. Verify SHA256SUMS.
+
+These files are the second edition: 252 source entries have wiki template
+markup rendered as plain text, with each earlier wording recorded in the
+`edition_corrections` table. The first edition is release archive-2007-v1.

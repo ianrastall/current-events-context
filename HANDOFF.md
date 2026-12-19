@@ -8,8 +8,8 @@ Current state and next work. Durable rules are in `AGENTS.md`; the plan is in
 
 | Years | Form |
 |---|---|
-| 2008-2025 | Second annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
-| 2002-2007 | Daily legacy seeds; exact wikitext cached for every dated revision; 2002 lacks 142 days, 2003 lacks 10 |
+| 2007-2025 | Second annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
+| 2002-2006 | Daily legacy seeds; exact wikitext cached for every dated revision; 2002 lacks 142 days, 2003 lacks 10 |
 | 2026 | Daily seeds, written by the daily workflow; see Phase 1 |
 | 2000 | Parked per-day SQLite experiment (10 days) |
 
@@ -63,8 +63,19 @@ the year to close.
   corrections. Releases `archive-2008-v1` and `archive-2008-v2`.
 - 1,830 duplicate files retired after exact-byte and Git checkpoint checks
   (checkpoint 7de0f83b).
-- Next in this line is 2007. 2002 and 2003 need a policy for their missing
+- Next in this line is 2006. 2002 and 2003 need a policy for their missing
   days before any complete-calendar edition.
+
+## 2007 edition (2026-12-18)
+
+- Same process as 2008 (`reference/overrides/2007-series.json`, checkpoint
+  29fc9f52): 365 days, 4,098 assertions, 211 uncited disclosed as unverified,
+  252 text corrections, 1,825 files retired. Releases `archive-2007-v1`/`-v2`.
+- Known source gap: unbalanced brackets on April 18 keep two entries (steel
+  works deaths; Euro 2012 hosts) as unclassified evidence, absent from event
+  counts and the site. A repair needs a successor extraction profile.
+- March 31 and April 1 entries are truncated to the words outside their
+  external links (pinned extractor behavior).
 
 ## Known issues
 

@@ -25,7 +25,7 @@ def recent_events(days: int = 7) -> str:
 
 @mcp.tool()
 def get_day(date: str) -> str:
-    """World events for one day, given as YYYY-MM-DD (coverage starts 2008)."""
+    """World events for one day, given as YYYY-MM-DD (coverage starts 2007)."""
     return store.range_text(date, date)
 
 
