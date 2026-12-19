@@ -1,7 +1,7 @@
 # Typeset yearbook
 
 A designed reading edition of an annual archive: *<year>: A Chronicle of the
-Year*, for 2009-2025. It is built from the same SQLite edition as the
+Year*, for 2008-2025. It is built from the same SQLite edition as the
 [print chronicle](../README.md), but it is set as a book for reading. Each PDF
 is attached to its `archive-<year>-v2` release. The print chronicle remains the preservation-oriented printout, with full URL and
 source registers. Neither one replaces the database.

@@ -62,6 +62,7 @@ embedded source paths and implementation snapshots.
 
 | Year | SQLite | Markdown | Dates | Event assertions |
 |---|---|---|---:|---:|
+| 2008 | [2008.sqlite](2008/2008.sqlite) | [2008.md](2008/2008.md) | 366 | 2,987 |
 | 2009 | [2009.sqlite](2009/2009.sqlite) | [2009.md](2009/2009.md) | 365 | 4,371 |
 | 2010 | [2010.sqlite](2010/2010.sqlite) | [2010.md](2010/2010.md) | 365 | 8,069 |
 | 2011 | [2011.sqlite](2011/2011.sqlite) | [2011.md](2011/2011.md) | 365 | 7,597 |
@@ -106,6 +107,10 @@ Consecutive citation-only lines retain their source placement under the
 [guarded continuation profile](reference/schema/ANNUAL_CONTINUATIONS.md), which
 does not certify their relevance or corroboration of the preceding statement.
 
+The 2008 edition preserves 2,987 assertions, with 51 uncited assertions
+disclosed as unverified and not independently researched. One unbulleted
+January 31 sentence remains unclassified evidence.
+
 The 2025 edition preserves 365 dates, 5,453 event assertions and 10,096 structural
 entries. Exact pinned Wikipedia inputs, category/topic hierarchy, original
 text, links, citations, source errors and existing GDELT content are retained.
@@ -127,7 +132,7 @@ This does not imply that a search was exhaustive or that the assertion is false.
 Use `python -m seed.annual_edition2 verify <year>/<year>.sqlite` (or `render`)
 for any annual edition. It dispatches to the profile each first edition pinned.
 
-The 2009-2025 files are [second editions](reference/schema/ANNUAL_EDITION2.md)
+The 2008-2025 files are [second editions](reference/schema/ANNUAL_EDITION2.md)
 (2026-12-18): wiki template markup in entry text is rendered as plain text, and
 every change is recorded in the database. First editions remain in git history
 and in the `archive-<year>-v1` releases.

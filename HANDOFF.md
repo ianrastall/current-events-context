@@ -8,8 +8,8 @@ Current state and next work. Durable rules are in `AGENTS.md`; the plan is in
 
 | Years | Form |
 |---|---|
-| 2009-2025 | Second annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
-| 2002-2008 | Daily legacy seeds; exact wikitext cached for every dated revision |
+| 2008-2025 | Second annual preservation editions (`<YYYY>/<YYYY>.sqlite` + `.md`) |
+| 2002-2007 | Daily legacy seeds; exact wikitext cached for every dated revision; 2002 lacks 142 days, 2003 lacks 10 |
 | 2026 | Daily seeds, written by the daily workflow; see Phase 1 |
 | 2000 | Parked per-day SQLite experiment (10 days) |
 
@@ -54,6 +54,17 @@ the year to close.
   are attached to the `-v2` releases; all pass `verify.py`. Fonts are in
   `~/.cache/current-events-context/fonts` (not committed). 2026 waits for the
   annual edition.
+
+## 2008 edition (2026-12-18)
+
+- Published with the `annual-series-1.5` profile
+  (`reference/overrides/2008-series.json`), then upgraded to a second edition:
+  366 days, 2,987 assertions, 51 uncited disclosed as unverified, 235 text
+  corrections. Releases `archive-2008-v1` and `archive-2008-v2`.
+- 1,830 duplicate files retired after exact-byte and Git checkpoint checks
+  (checkpoint 7de0f83b).
+- Next in this line is 2007. 2002 and 2003 need a policy for their missing
+  days before any complete-calendar edition.
 
 ## Known issues
 
