@@ -11,8 +11,8 @@ research was not performed. No complete or partial full-event review is claimed.
 
 Some entries lose words where the source used an external link as part of the
 sentence; the words remain with the citations and in the embedded source. This
-affects entries on January 3, February 16, June 6, June 13, August 22, November 2
-(two) and November 30.
+affects entries on January 3, February 16, June 6, June 13, August 18, August 22,
+November 2 (two) and November 30. The project site and downloads include them.
 
 Complete source statements on January 31, March 20, May 11 and September 17
 remain assertions with their nested source children. Three "2006 North Korean

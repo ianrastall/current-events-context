@@ -29,8 +29,9 @@ used; GDELT is not distributed.
   templates show their own arguments without unit conversion or live
   expansion, and maintenance tags and comments are dropped. Entries that use
   templates are projected again from the retained source line, because the
-  pinned extractor erases templates inside link labels and italics. A bullet
-  with no text left is not a record.
+  pinned extractor erases templates inside link labels and italics. External
+  link labels that are part of a sentence are kept (`seed/linktext.py`; see
+  `ANNUAL_LINKTEXT.md`). A bullet with no text left is not a record.
 - Fixed key order, absent values `null` or `[]`, UTF-8, LF, ordered by date
   then source position.
 - Unclassified entries, orphan topics and warnings are not records; per-date

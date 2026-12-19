@@ -140,7 +140,7 @@ For new editions selecting annual-series-1.3, the
 also permits uncited assertions without separate evidence. They remain
 explicitly unverified, with exact source identity and research status recorded.
 This does not imply that a search was exhaustive or that the assertion is false.
-Use `python -m seed.annual_edition2 verify <year>/<year>.sqlite` (or `render`)
+Use `python -m seed.annual_linktext verify <year>/<year>.sqlite` (or `render`)
 for any annual edition. It dispatches to the profile each first edition pinned.
 
 The 2006-2025 files are [second editions](reference/schema/ANNUAL_EDITION2.md)

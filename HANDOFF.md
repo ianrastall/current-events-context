@@ -63,7 +63,8 @@ the year to close.
   corrections. Releases `archive-2008-v1` and `archive-2008-v2`.
 - 1,830 duplicate files retired after exact-byte and Git checkpoint checks
   (checkpoint 7de0f83b).
-- Next in this line is 2005. 2002 and 2003 need a policy for their missing
+- Next in this line is 2005: use `seed.annual_linktext` with config version
+  `annual-series-1.6`, one edition with no `annual_edition2` upgrade. 2002 and 2003 need a policy for their missing
   days before any complete-calendar edition.
 
 ## 2007 edition (2026-12-18)
@@ -92,10 +93,12 @@ the year to close.
 
 ## Known issues
 
-- The pinned extractor treats an external link's label as citation text, so
-  words the source wrote as link text drop out of the sentence. Seen in eight
-  2006 entries, 2007-03-31/04-01, 2008-02-28 and 2008-11-15; 2009-2025 not
-  surveyed. A fix needs a successor extraction profile.
+- The pinned extractor drops link words written as part of a sentence. Fixed
+  for new editions (annual-series-1.6) and for the site and downloads. The
+  published 2006-2025 SQLite, Markdown and PDFs still lack them: 43 entries
+  match the rule, in 2006-2012, 2014, 2017, 2024 and 2025. Changing those files
+  needs successor editions.
+- The rule misses a capitalized title ending a sentence (2012-09-07).
 - `seed/wikipedia.py` is pinned by the published editions and, for modern
   dates, falls back to the monthly page when the daily page fetch fails or
   parses empty, which yields flat unpinned output. `seed/layout.py` recovers

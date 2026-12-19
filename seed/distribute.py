@@ -25,7 +25,8 @@ from pathlib import Path
 import yaml
 
 from seed import annual_access, annual_edition2
-from seed.plaintext import entry_text, plain
+from seed.linktext import entry_text
+from seed.plaintext import plain
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://ianrastall.github.io/current-events-context/"

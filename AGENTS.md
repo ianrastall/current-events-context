@@ -67,9 +67,13 @@ replace embedded implementation snapshots. New editorial research and changed
 extraction require an explicit successor edition/migration. Current published
 years and remaining work belong in `HANDOFF.md`.
 
-Use `seed.annual_edition2` to verify/render annual editions. For a second
+Use `seed.annual_linktext` to build new annual editions and to verify or render
+any of them. Its own profile, annual-series-1.6, keeps sentence link labels and
+writes plain text at build time, so those editions are never upgraded with
+`annual_edition2`. It hands every other edition to `seed.annual_edition2`.
+For a second
 edition it recovers and verifies the first edition, then checks the recorded
-text corrections. It calls `seed.annual_continuations`, which dispatches each
+text corrections. `seed.annual_edition2` calls `seed.annual_continuations`, which dispatches each
 pinned profile, including the frozen 2024/2025 implementations.
 `seed/plaintext.py` is embedded in the second editions: do not change it;
 later rendering rules go in a new, separately versioned module.
