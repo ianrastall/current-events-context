@@ -2,10 +2,10 @@ schema_version: extraction-1.0
 date: '2026-12-18'
 source_page:
   page: Portal:Current events/2026 December 18
-  revision_id: 1392304275
-  revision_timestamp: '2026-12-19T00:09:43Z'
+  revision_id: 1392351834
+  revision_timestamp: '2026-12-19T06:42:23Z'
   source_mode: wikitext
-  source_sha256: ca6d41c3ee308677a1f3a1cafd7ca29846c22b50da1667f0a0608a651eab6d06
+  source_sha256: 39782ebc2d076a09f130750c520b8211fe818d01b2e24b7ccf71f4fb488d48eb
 categories:
 - name: Armed conflicts and attacks
   links: []
@@ -259,6 +259,37 @@ categories:
       raw: '[https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/ (Reuters)]'
   line: 11
   raw: '''''''Disasters and accidents'''''''
+- name: Health and environment
+  links: []
+  citations: []
+  entries:
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 18
+    raw: '*[[China]] reports its first cases of [[MERS]] in 11 years including one death. [https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646 (CNA)]'
+    text: China reports its first cases of MERS in 11 years including one death.
+    links:
+    - surface: China
+      target: China
+      red_link: null
+      raw: '[[China]]'
+    - surface: MERS
+      target: MERS
+      red_link: null
+      raw: '[[MERS]]'
+    citations:
+    - url: https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646
+      display: (CNA)
+      publisher: CNA
+      via: null
+      language: null
+      raw: '[https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646 (CNA)]'
+  line: 17
+  raw: '''''''Health and environment'''''''
 - name: Law and crime
   links: []
   citations: []
@@ -269,7 +300,7 @@ categories:
     source_path:
     - 1
     parent_path: null
-    line: 18
+    line: 21
     raw: '*[[Killing of Brian Thompson]]'
     text: Killing of Brian Thompson
     links:
@@ -286,7 +317,7 @@ categories:
     - 1
     parent_path:
     - 1
-    line: 19
+    line: 22
     raw: '**[[Luigi Mangione]] is sentenced to over 35 years in [[United States]] [[List of United States federal prisons|federal prison]] for the [[stalking]] and [[Murder in United States law|murder]] of [[UnitedHealthcare]] CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the [[U.S. state|state]] of [[New York (state)|New York]]. [https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ (Reuters)]'
     text: Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.
     links:
@@ -335,7 +366,7 @@ categories:
     source_path:
     - 2
     parent_path: null
-    line: 20
+    line: 23
     raw: '*[[Neo-Nazism in Ukraine]]'
     text: Neo-Nazism in Ukraine
     links:
@@ -352,7 +383,7 @@ categories:
     - 1
     parent_path:
     - 2
-    line: 21
+    line: 24
     raw: '**The [[Neo-Nazism|neo-Nazi]] [[Maniac Murder Cult]] is designated as a [[United States Department of State list of Foreign Terrorist Organizations|foreign terrorist organization]] by the U.S. [[Department of State]]. [https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/ (Reuters)]'
     text: The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.
     links:
@@ -385,7 +416,7 @@ categories:
     source_path:
     - 3
     parent_path: null
-    line: 22
+    line: 25
     raw: '*Four people are killed and nine more injured in a [[mass shooting]] near a [[mosque]] in [[Zirkuh County]], [[Iran]]. The perpetrator is arrested. [https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/ (Reuters)]'
     text: Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.
     links:
@@ -412,14 +443,74 @@ categories:
       via: null
       language: null
       raw: '[https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/ (Reuters)]'
-  line: 17
+  line: 20
   raw: '''''''Law and crime'''''''
+- name: Sports
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 28
+    raw: '*[[MLS Cup 2026]]'
+    text: MLS Cup 2026
+    links:
+    - surface: MLS Cup 2026
+      target: MLS Cup 2026
+      red_link: null
+      raw: '[[MLS Cup 2026]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 29
+    raw: '**[[Vancouver Whitecaps FC]] win their first [[Major League Soccer]] championship by defeating the [[New England Revolution]] 1–0 at [[BC Place]] in [[Vancouver]], Canada. [https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution (The Guardian)]'
+    text: Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.
+    links:
+    - surface: Vancouver Whitecaps FC
+      target: Vancouver Whitecaps FC
+      red_link: null
+      raw: '[[Vancouver Whitecaps FC]]'
+    - surface: Major League Soccer
+      target: Major League Soccer
+      red_link: null
+      raw: '[[Major League Soccer]]'
+    - surface: New England Revolution
+      target: New England Revolution
+      red_link: null
+      raw: '[[New England Revolution]]'
+    - surface: BC Place
+      target: BC Place
+      red_link: null
+      raw: '[[BC Place]]'
+    - surface: Vancouver
+      target: Vancouver
+      red_link: null
+      raw: '[[Vancouver]]'
+    citations:
+    - url: https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution
+      display: (The Guardian)
+      publisher: The Guardian
+      via: null
+      language: null
+      raw: '[https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution (The Guardian)]'
+  line: 27
+  raw: '''''''Sports'''''''
 warnings:
 - code: UNSUPPORTED_CONTENT
   date: '2026-12-18'
   source_page: Portal:Current events/2026 December 18
-  revision_id: 1392304275
-  source_sha256: ca6d41c3ee308677a1f3a1cafd7ca29846c22b50da1667f0a0608a651eab6d06
+  revision_id: 1392351834
+  source_sha256: 39782ebc2d076a09f130750c520b8211fe818d01b2e24b7ccf71f4fb488d48eb
   category: null
   source_path: null
   line: 1
@@ -430,11 +521,11 @@ warnings:
 - code: UNSUPPORTED_CONTENT
   date: '2026-12-18'
   source_page: Portal:Current events/2026 December 18
-  revision_id: 1392304275
-  source_sha256: ca6d41c3ee308677a1f3a1cafd7ca29846c22b50da1667f0a0608a651eab6d06
-  category: Law and crime
+  revision_id: 1392351834
+  source_sha256: 39782ebc2d076a09f130750c520b8211fe818d01b2e24b7ccf71f4fb488d48eb
+  category: Sports
   source_path: null
-  line: 24
+  line: 31
   raw: '{{Current events|year=2026|month=12|day=18|bottom=yes}}'
   interpretation: null
   message: Unrecognized structural content retained in warning
