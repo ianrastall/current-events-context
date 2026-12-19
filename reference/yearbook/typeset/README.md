@@ -1,9 +1,9 @@
 # Typeset yearbook
 
-A designed reading edition of an annual archive: *2025: A Chronicle of the
-Year*. It is built from the same SQLite edition as the
-[print chronicle](../README.md), but it is set as a book for reading. The
-print chronicle remains the preservation-oriented printout, with full URL and
+A designed reading edition of an annual archive: *<year>: A Chronicle of the
+Year*, for 2009-2025. It is built from the same SQLite edition as the
+[print chronicle](../README.md), but it is set as a book for reading. Each PDF
+is attached to its `archive-<year>-v2` release. The print chronicle remains the preservation-oriented printout, with full URL and
 source registers. Neither one replaces the database.
 
 ## Design
@@ -29,6 +29,9 @@ source registers. Neither one replaces the database.
   and a colophon with the database, generator and template SHA-256.
 - PDF bookmarks for every section and every day; tagged PDF output.
 
+Years before the portal used subject headings (most of 2009 and part of 2010)
+print those entries without a category label.
+
 Presentation-only changes: straight quotes become curly quotes, and invisible
 direction and zero-width marks are dropped. Unlike the print chronicle, dashes
 are left as captured. Index headings use MediaWiki's case-insensitive first
@@ -38,10 +41,10 @@ letter, and underscores become spaces.
 
 ```powershell
 python -m pip install -r reference/yearbook/typeset/requirements.txt
-python reference/yearbook/typeset/book.py 2025/2025.sqlite --edition-date 2026-10-21 `
+python reference/yearbook/typeset/book.py 2025/2025.sqlite --edition-date 2026-12-18 `
     --font-dir path/to/source-fonts --keep-json tmp/pdfs/2025-yearbook.json `
-    --output dist/2025-yearbook.pdf
-python reference/yearbook/typeset/verify.py tmp/pdfs/2025-yearbook.json dist/2025-yearbook.pdf
+    --output dist/yearbooks/2025-yearbook.pdf
+python reference/yearbook/typeset/verify.py tmp/pdfs/2025-yearbook.json dist/yearbooks/2025-yearbook.pdf
 ```
 
 `--font-dir` must contain the static OTF files of

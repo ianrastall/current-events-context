@@ -50,9 +50,10 @@ the year to close.
   Upload the blobs in batches to temporary `refs/uploads/*` first.
 - `seed.yearbook` commands reject 2013, 2015 and 2019 on the second edition
   (reviews hash first-edition wording); the module is pinned.
-- Then: a PDF per year from `reference/yearbook/typeset` (generalised from
-  2025, not yet compiled). Needs Source Serif 4 and Source Sans 3 OTF files;
-  maintainer asked whether to download them.
+- PDFs for 2009-2025 (`reference/yearbook/typeset`, edition date 2026-12-18)
+  are attached to the `-v2` releases; all pass `verify.py`. Fonts are in
+  `~/.cache/current-events-context/fonts` (not committed). 2026 waits for the
+  annual edition.
 
 ## Known issues
 

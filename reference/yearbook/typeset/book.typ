@@ -21,6 +21,7 @@
   politics: rgb("#2f5d86"), relations: rgb("#2e7264"), business: rgb("#6a7832"),
   sports: rgb("#7a4c86"), arts: rgb("#a14f69"), science: rgb("#2a7a93"),
   health: rgb("#4e8746"), other: rgb("#7a7670"),
+  uncat: rgb("#b9b4ac"),
 )
 
 #let text-face = ("Source Serif 4 SmText", "SimSun", "Segoe UI Symbol")
@@ -206,9 +207,11 @@
 
 #let category-block(s, mark: none) = block(above: 8.5pt, below: 3.5pt, sticky: true, width: 100%)[
   #callout(mark)
-  #box(baseline: 0.5pt, square(size: 5pt, fill: catcolor.at(s.key), stroke: none))
-  #h(3pt)
-  #text(font: sans, size: 6.6pt, weight: "bold", tracking: 1pt, fill: catcolor.at(s.key), upper(s.name))
+  #if s.name != "" {
+    box(baseline: 0.5pt, square(size: 5pt, fill: catcolor.at(s.key), stroke: none))
+    h(3pt)
+    text(font: sans, size: 6.6pt, weight: "bold", tracking: 1pt, fill: catcolor.at(s.key), upper(s.name))
+  }
 ]
 
 #let day-header(d, m, mark: none) = block(above: 13pt, below: 4pt, sticky: true, breakable: false, width: 100%)[
@@ -448,7 +451,7 @@
 
   This book is a day-by-day chronicle of #year. It reprints, in calendar order, every one of the #num(meta.entries) event entries recorded for the year on the Current Events portal of the English-language Wikipedia, together with the story headings under which the portal's editors filed them and the news reports they cited.
 
-  #runin[The source]The Current Events portal is a collaboratively edited digest of the news. Each day's page lists short, present-tense summaries under subject headings — armed conflicts and attacks, politics and elections, disasters and accidents, and so on — usually with a link to one or more published reports. Entries are written close to the events they describe and are revised afterward. They reflect the judgment of volunteer editors about what was notable, and the coverage of the largely English-language press on which they draw. They are neither a complete record of the year nor a neutral sample of it.
+  #runin[The source]The Current Events portal is a collaboratively edited digest of the news. Each day's page lists short, present-tense summaries, #if meta.uncategorized * 2 < meta.entries [under subject headings — armed conflicts and attacks, politics and elections, disasters and accidents, and so on —] usually with a link to one or more published reports. Entries are written close to the events they describe and are revised afterward. They reflect the judgment of volunteer editors about what was notable, and the coverage of the largely English-language press on which they draw. They are neither a complete record of the year nor a neutral sample of it.
 
   #runin[The text]Each day's page was captured at a specific revision, identified in the Register of Source Revisions, and its entries were extracted mechanically, keeping their order, hierarchy and wording. The original wording is retained throughout, including errors of fact, spelling or grammar, and reports that later proved incomplete. Only typographic conventions have changed: straight quotation marks are printed as curly ones, and invisible formatting characters are omitted.
 
@@ -456,7 +459,15 @@
 
   #runin[Sources]The news organizations cited for each entry are named in small type at its end; in the digital edition each name links to the cited report. A citation shows what the portal's editors relied on. It does not mean that the report has been consulted for this edition, or that it supports every detail of the entry. #plural(meta.uncited, "entry was", "entries were") left uncited by the portal.
 
-  #runin[Editorial notes]A small number of entries have been checked against primary or publisher sources. Where that research supports, narrows, corrects or re-dates an entry, a shaded note follows it; the original entry is never altered. This edition carries #plural(notes-by-kind("Editorial note"), "editorial note", "editorial notes") and #plural(notes-by-kind("Scoped check"), "scoped check", "scoped checks"), each limited to its stated scope and all listed under Editorial Notes and Checks. Every other entry stands as the portal recorded it and has not been independently verified.
+  #if meta.uncategorized > 0 [
+    #runin[Categories]The portal had not yet filed every entry under a subject heading: #num(meta.uncategorized) of this year's #num(meta.entries) entries carry none. They are printed without a category label and counted as having no category.
+  ]
+
+  #if data.notes.len() == 0 [
+    #runin[Verification]No entry in this volume has been independently checked. Every entry stands as the portal recorded it.
+  ] else [
+    #runin[Editorial notes]A small number of entries have been checked against primary or publisher sources. Where that research supports, narrows, corrects or re-dates an entry, a shaded note follows it; the original entry is never altered. This edition carries #plural(notes-by-kind("Editorial note"), "editorial note", "editorial notes") and #plural(notes-by-kind("Scoped check"), "scoped check", "scoped checks"), each limited to its stated scope and all listed under Editorial Notes and Checks. Every other entry stands as the portal recorded it and has not been independently verified.
+  ]
 
   #runin[Counts]All counts and charts measure entries in the archive. They describe the attention of the portal, not the scale, severity or importance of events. A single continuing story may produce entries on many days, and a single entry may report several developments.
 
@@ -471,9 +482,14 @@
 #heading(level: 1, "Reading an Entry")
 #{
   let m = data.months.first()
-  let d = m.days.first()
-  let s = d.sections.first()
+  // The specimen needs a story heading; early years often open without one.
+  let has-story(s) = s.groups.any(g => g.path.len() > 0)
+  let d = m.days.find(d => d.sections.any(has-story))
+  if d == none { d = m.days.first() }
+  let s = d.sections.find(has-story)
+  if s == none { s = d.sections.first() }
   let g = s.groups.find(g => g.path.len() > 0)
+  if g == none { g = s.groups.first() }
   let color = catcolor.at(s.key)
   v(0.25in)
   title-block([Reading an Entry], eyebrow: [Introduction], dek: [Every day of the year follows the same pattern. The opening of #pretty-date(d.date) is reproduced here with its parts identified.])
@@ -492,7 +508,7 @@
       v(10pt)
       item(1, [The day], [Date and weekday as given by the portal, with the number of entries recorded that day. Days follow in calendar order; the running heads give the range of dates on each page.])
       v(10pt)
-      item(2, [Category], [The portal's subject heading, printed as archived. The colored square is repeated beside each entry and in the charts.])
+      item(2, [Category], [The portal's subject heading, where it gave one, printed as archived. The colored square is repeated beside each entry and in the charts.])
       v(10pt)
       item(3, [Story heading], [The continuing story under which the entry was filed. Nested stories are separated by ›. Entries filed without a story heading appear directly under the category.])
       v(10pt)
@@ -677,8 +693,7 @@
 #heading(level: 1, "Editorial Notes and Checks")
 #{
   title-block([Editorial Notes and Checks], eyebrow: [Reference], dek: [Entries researched for this edition. Each finding concerns only its stated scope; access failures do not establish that a claim is false.])
-  if data.notes.len() == 0 [No entry in this volume carries a separate editorial note.]
-  context {
+  if data.notes.len() == 0 [No entry in this volume carries a separate editorial note.] else { context {
     let pages = (:)
     for m in query(<ev>) { pages.insert(str(m.value), m.location().page()) }
     set par(justify: false, leading: 0.5em)
@@ -693,7 +708,7 @@
         text(size: 8pt, n.statement),
       )).flatten(),
       table.hline(stroke: 0.6pt + ink))
-  }
+  } }
 }
 
 #section-end()

@@ -42,7 +42,7 @@ CATEGORY_NAMES = {
     'disaster': 'Disasters and accidents', 'politics': 'Politics and elections',
     'relations': 'International relations', 'business': 'Business and economy',
     'sports': 'Sports', 'arts': 'Arts and culture', 'science': 'Science and technology',
-    'health': 'Health and environment', 'other': 'Other',
+    'health': 'Health and environment', 'other': 'Other', 'uncat': 'No category',
 }
 INVISIBLE = dict.fromkeys(map(ord, '\u200e\u200f\u200b\ufeff'))
 
@@ -52,7 +52,10 @@ def sha(payload):
 
 
 def category_key(name):
-    return CATEGORY_KEYS.get((name or '').strip().casefold(), 'other')
+    name = (name or '').strip().casefold()
+    if name in ('', 'uncategorized'):
+        return 'uncat'
+    return CATEGORY_KEYS.get(name, 'other')
 
 
 def typographic(text):
@@ -172,7 +175,7 @@ def build_data(archive, edition_date, sample=None):
         k = (e['date'], e['category_ord'], e['ord'])
         chain = archive.ancestors(e)
         if chain:
-            name = typographic(chain[0]['text'])
+            name = typographic(chain[0]['text']).rstrip(' :')
             story_days[name].add(e['date'])
             story_months[name][int(e['date'][5:7])] += 1
         for node in [*chain, e]:
@@ -214,7 +217,7 @@ def build_data(archive, edition_date, sample=None):
             for e in (x for x in by_month[m] if x['date'] == date):
                 k = (e['date'], e['category_ord'], e['ord'])
                 if not sections or sections[-1]['ord'] != e['category_ord']:
-                    sections.append({'ord': e['category_ord'], 'name': ' '.join((e['category'] or 'Uncategorized').split()),
+                    sections.append({'ord': e['category_ord'], 'name': ' '.join((e['category'] or '').split()),
                                      'key': category_key(e['category']), 'groups': []})
                 path = [typographic(a['text']) for a in archive.ancestors(e)]
                 groups = sections[-1]['groups']
@@ -223,7 +226,7 @@ def build_data(archive, edition_date, sample=None):
                 groups[-1]['events'].append({
                     'id': eid[k],
                     'text': typographic(e['text']),
-                    'cites': [{'name': typographic((c['publisher'] or c['display'] or 'Source').strip().strip('()').strip()),
+                    'cites': [{'name': typographic((c['publisher'] or c['display'] or '').strip().strip('()').strip() or 'Source'),
                                'url': c['url']} for c in archive.citations[k]],
                     'notes': notes.get(k, []),
                 })
@@ -283,6 +286,7 @@ def build_data(archive, edition_date, sample=None):
             'structural': len(archive.entries),
             'citations': sum(len(v) for v in archive.citations.values()),
             'publishers': len(publishers), 'subjects': len(index),
+            'uncategorized': year_cats['uncat'],
             'empty_markers': archive.notices.get('SOURCE_EMPTY_MARKER', 0), 'edition': archive.edition,
             'stories': len(story_days), 'uncited': sum(1 for e in events if not archive.citations[(e['date'], e['category_ord'], e['ord'])]),
         },
