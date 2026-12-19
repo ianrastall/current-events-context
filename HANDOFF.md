@@ -44,7 +44,12 @@ the year to close.
   `seed/annual_edition2.py`, `reference/schema/ANNUAL_EDITION2.md`.
   First editions: git history and the existing `-v1` releases.
 - `book/2025` is repinned to the second edition (one excluded entry changed).
-- Next: publish `archive-<year>-v2` releases.
+- All 17 `archive-<year>-v2` releases are published with verified asset hashes.
+  CI run 50414059862 (cc9eb020) passed, including full annual replay.
+- A push that rewrites the annual databases exceeds GitHub's upload timeout.
+  Upload the blobs in batches to temporary `refs/uploads/*` first.
+- `seed.yearbook` commands reject 2013, 2015 and 2019 on the second edition
+  (reviews hash first-edition wording); the module is pinned.
 - Then: a PDF per year from `reference/yearbook/typeset` (generalised from
   2025, not yet compiled). Needs Source Serif 4 and Source Sans 3 OTF files;
   maintainer asked whether to download them.
