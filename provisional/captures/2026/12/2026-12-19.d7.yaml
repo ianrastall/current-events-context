@@ -1,0 +1,867 @@
+schema_version: extraction-1.0
+date: '2026-12-19'
+source_page:
+  page: Portal:Current events/2026 December 19
+  revision_id: 1392876999
+  revision_timestamp: '2026-12-22T19:21:16Z'
+  source_mode: wikitext
+  source_sha256: 628dc8fc907edf206e14fd18deaf4adb1ef8c592a3791cca050f8010b419af81
+categories:
+- name: Armed conflicts and attacks
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 4
+    raw: '*[[Middle Eastern crisis (2023–present)|Middle Eastern crisis]]'
+    text: Middle Eastern crisis
+    links:
+    - surface: Middle Eastern crisis
+      target: Middle Eastern crisis (2023–present)
+      red_link: null
+      raw: '[[Middle Eastern crisis (2023–present)|Middle Eastern crisis]]'
+    citations: []
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 5
+    raw: '** [[Yemeni civil war (2014–present)|Yemeni civil war]]'
+    text: Yemeni civil war
+    links:
+    - surface: Yemeni civil war
+      target: Yemeni civil war (2014–present)
+      red_link: null
+      raw: '[[Yemeni civil war (2014–present)|Yemeni civil war]]'
+    citations: []
+  - role: topic
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 1
+    - 1
+    - 1
+    parent_path:
+    - 1
+    - 1
+    line: 6
+    raw: '*** [[Houthi–Saudi conflict]]'
+    text: Houthi–Saudi conflict
+    links:
+    - surface: Houthi–Saudi conflict
+      target: Houthi–Saudi conflict
+      red_link: null
+      raw: '[[Houthi–Saudi conflict]]'
+    citations: []
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 1
+    - 1
+    - 1
+    parent_path:
+    - 1
+    - 1
+    - 1
+    line: 7
+    raw: '****The [[Houthis]] attack three [[power station]]s in the [[Jazan Province]], [[Saudi Arabia]], including at [[Al Madaya]]. [https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations (Al Jazeera)]'
+    text: The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.
+    links:
+    - surface: Houthis
+      target: Houthis
+      red_link: null
+      raw: '[[Houthis]]'
+    - surface: power station
+      target: power station
+      red_link: null
+      raw: '[[power station]]'
+    - surface: Jazan Province
+      target: Jazan Province
+      red_link: null
+      raw: '[[Jazan Province]]'
+    - surface: Saudi Arabia
+      target: Saudi Arabia
+      red_link: null
+      raw: '[[Saudi Arabia]]'
+    - surface: Al Madaya
+      target: Al Madaya
+      red_link: null
+      raw: '[[Al Madaya]]'
+    citations:
+    - url: https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations (Al Jazeera)]'
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 1
+    - 1
+    - 2
+    parent_path:
+    - 1
+    - 1
+    - 1
+    line: 8
+    raw: '****Seven people are killed and 20 others are wounded by [[Saudi-led intervention in the Yemeni civil war|Saudi airstrikes]] in [[Sanaa]], [[Houthi-controlled territory of Yemen|Houthi-controlled Yemen]]. [https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations (Al Jazeera)] '
+    text: Seven people are killed and 20 others are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.
+    links:
+    - surface: Saudi airstrikes
+      target: Saudi-led intervention in the Yemeni civil war
+      red_link: null
+      raw: '[[Saudi-led intervention in the Yemeni civil war|Saudi airstrikes]]'
+    - surface: Sanaa
+      target: Sanaa
+      red_link: null
+      raw: '[[Sanaa]]'
+    - surface: Houthi-controlled Yemen
+      target: Houthi-controlled territory of Yemen
+      red_link: null
+      raw: '[[Houthi-controlled territory of Yemen|Houthi-controlled Yemen]]'
+    citations:
+    - url: https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations (Al Jazeera)]'
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 1
+    - 1
+    - 3
+    parent_path:
+    - 1
+    - 1
+    - 1
+    line: 9
+    raw: '****[[Saudi Arabia]] "takes action" against three vessels in [[Yemen]]i waters that it accused of [[Arms trafficking|smuggling weapons]] to the Houthis. [https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/ (Reuters)]'
+    text: Saudi Arabia "takes action" against three vessels in Yemeni waters that it accused of smuggling weapons to the Houthis.
+    links:
+    - surface: Saudi Arabia
+      target: Saudi Arabia
+      red_link: null
+      raw: '[[Saudi Arabia]]'
+    - surface: Yemen
+      target: Yemen
+      red_link: null
+      raw: '[[Yemen]]'
+    - surface: smuggling weapons
+      target: Arms trafficking
+      red_link: null
+      raw: '[[Arms trafficking|smuggling weapons]]'
+    citations:
+    - url: https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/ (Reuters)]'
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 2
+    parent_path:
+    - 1
+    line: 10
+    raw: '**[[Gaza war]]'
+    text: Gaza war
+    links:
+    - surface: Gaza war
+      target: Gaza war
+      red_link: null
+      raw: '[[Gaza war]]'
+    citations: []
+  - role: event
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 1
+    - 2
+    - 1
+    parent_path:
+    - 1
+    - 2
+    line: 11
+    raw: '***[[Israel]]i attacks kill eight [[Palestinians]] in the [[Gaza Strip]], including a girl and a man who died from wounds sustained the previous night. Three other people are killed in an Israeli strike on a [[Palestinian Civil Police Force (Hamas)|police station]] in [[Khan Younis]]. [https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386 (AFP via Anadolu Agency)] [https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter (Al Jazeera)]'
+    text: Israeli attacks kill eight Palestinians in the Gaza Strip, including a girl and a man who died from wounds sustained the previous night. Three other people are killed in an Israeli strike on a police station in Khan Younis.
+    links:
+    - surface: Israel
+      target: Israel
+      red_link: null
+      raw: '[[Israel]]'
+    - surface: Palestinians
+      target: Palestinians
+      red_link: null
+      raw: '[[Palestinians]]'
+    - surface: Gaza Strip
+      target: Gaza Strip
+      red_link: null
+      raw: '[[Gaza Strip]]'
+    - surface: police station
+      target: Palestinian Civil Police Force (Hamas)
+      red_link: null
+      raw: '[[Palestinian Civil Police Force (Hamas)|police station]]'
+    - surface: Khan Younis
+      target: Khan Younis
+      red_link: null
+      raw: '[[Khan Younis]]'
+    citations:
+    - url: https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386
+      display: (AFP via Anadolu Agency)
+      publisher: AFP
+      via: Anadolu Agency
+      language: null
+      raw: '[https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386 (AFP via Anadolu Agency)]'
+    - url: https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter (Al Jazeera)]'
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 3
+    parent_path:
+    - 1
+    line: 12
+    raw: '**[[Insurgency in Sistan and Balochistan]]'
+    text: Insurgency in Sistan and Balochistan
+    links:
+    - surface: Insurgency in Sistan and Balochistan
+      target: Insurgency in Sistan and Balochistan
+      red_link: null
+      raw: '[[Insurgency in Sistan and Balochistan]]'
+    citations: []
+  - role: event
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 1
+    - 3
+    - 1
+    parent_path:
+    - 1
+    - 3
+    line: 13
+    raw: '***Four [[Pakistanis in Iran|Pakistani]] nationals are killed and two others are injured in an attack in [[Darkas]], [[Sistan and Baluchestan province]], [[Iran]]. [https://www.dawn.com/news/2052591 (''''Dawn'''')]'
+    text: Four Pakistani nationals are killed and two others are injured in an attack in Darkas, Sistan and Baluchestan province, Iran.
+    links:
+    - surface: Pakistani
+      target: Pakistanis in Iran
+      red_link: null
+      raw: '[[Pakistanis in Iran|Pakistani]]'
+    - surface: Darkas
+      target: Darkas
+      red_link: null
+      raw: '[[Darkas]]'
+    - surface: Sistan and Baluchestan province
+      target: Sistan and Baluchestan province
+      red_link: null
+      raw: '[[Sistan and Baluchestan province]]'
+    - surface: Iran
+      target: Iran
+      red_link: null
+      raw: '[[Iran]]'
+    citations:
+    - url: https://www.dawn.com/news/2052591
+      display: (Dawn)
+      publisher: Dawn
+      via: null
+      language: null
+      raw: '[https://www.dawn.com/news/2052591 (''''Dawn'''')]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 2
+    parent_path: null
+    line: 14
+    raw: '*[[Russo-Ukrainian war (2022–present)|Russo-Ukrainian war]]'
+    text: Russo-Ukrainian war
+    links:
+    - surface: Russo-Ukrainian war
+      target: Russo-Ukrainian war (2022–present)
+      red_link: null
+      raw: '[[Russo-Ukrainian war (2022–present)|Russo-Ukrainian war]]'
+    citations: []
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 2
+    - 1
+    parent_path:
+    - 2
+    line: 15
+    raw: '**[[Ukrainian drone strikes against Russia during the Russian invasion of Ukraine]]'
+    text: Ukrainian drone strikes against Russia during the Russian invasion of Ukraine
+    links:
+    - surface: Ukrainian drone strikes against Russia during the Russian invasion of Ukraine
+      target: Ukrainian drone strikes against Russia during the Russian invasion of Ukraine
+      red_link: null
+      raw: '[[Ukrainian drone strikes against Russia during the Russian invasion of Ukraine]]'
+    citations: []
+  - role: event
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 2
+    - 1
+    - 1
+    parent_path:
+    - 2
+    - 1
+    line: 16
+    raw: '***[[Armed Forces of Ukraine|Ukrainian]] [[drone warfare|drones]] attack the [[Rostvertol]] [[military helicopter]] manufacturing plant in [[Rostov-on-Don]], [[Russia]]. [https://www.kyivpost.com/post/93429 (''''Kyiv Post'''')]'
+    text: Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.
+    links:
+    - surface: Ukrainian
+      target: Armed Forces of Ukraine
+      red_link: null
+      raw: '[[Armed Forces of Ukraine|Ukrainian]]'
+    - surface: drones
+      target: drone warfare
+      red_link: null
+      raw: '[[drone warfare|drones]]'
+    - surface: Rostvertol
+      target: Rostvertol
+      red_link: null
+      raw: '[[Rostvertol]]'
+    - surface: military helicopter
+      target: military helicopter
+      red_link: null
+      raw: '[[military helicopter]]'
+    - surface: Rostov-on-Don
+      target: Rostov-on-Don
+      red_link: null
+      raw: '[[Rostov-on-Don]]'
+    - surface: Russia
+      target: Russia
+      red_link: null
+      raw: '[[Russia]]'
+    citations:
+    - url: https://www.kyivpost.com/post/93429
+      display: (Kyiv Post)
+      publisher: Kyiv Post
+      via: null
+      language: null
+      raw: '[https://www.kyivpost.com/post/93429 (''''Kyiv Post'''')]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 3
+    parent_path: null
+    line: 17
+    raw: '*[[2026 Bangladesh political violence]]'
+    text: 2026 Bangladesh political violence
+    links:
+    - surface: 2026 Bangladesh political violence
+      target: 2026 Bangladesh political violence
+      red_link: null
+      raw: '[[2026 Bangladesh political violence]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 3
+    - 1
+    parent_path:
+    - 3
+    line: 18
+    raw: '**At least nine people are killed and over 100 others are injured in clashes between [[Awami League]] supporters and security forces in [[Muksudpur Upazila]], [[Gopalganj District, Bangladesh|Gopalganj District]], and [[Rajoir Upazila]], [[Madaripur District]], [[Bangladesh]]. [https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221 (''''The Business Standard'''')] [https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/ (Reuters)] [https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece (''''The Hindu'''')]'
+    text: At least nine people are killed and over 100 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.
+    links:
+    - surface: Awami League
+      target: Awami League
+      red_link: null
+      raw: '[[Awami League]]'
+    - surface: Muksudpur Upazila
+      target: Muksudpur Upazila
+      red_link: null
+      raw: '[[Muksudpur Upazila]]'
+    - surface: Gopalganj District
+      target: Gopalganj District, Bangladesh
+      red_link: null
+      raw: '[[Gopalganj District, Bangladesh|Gopalganj District]]'
+    - surface: Rajoir Upazila
+      target: Rajoir Upazila
+      red_link: null
+      raw: '[[Rajoir Upazila]]'
+    - surface: Madaripur District
+      target: Madaripur District
+      red_link: null
+      raw: '[[Madaripur District]]'
+    - surface: Bangladesh
+      target: Bangladesh
+      red_link: null
+      raw: '[[Bangladesh]]'
+    citations:
+    - url: https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221
+      display: (The Business Standard)
+      publisher: The Business Standard
+      via: null
+      language: null
+      raw: '[https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221 (''''The Business Standard'''')]'
+    - url: https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/ (Reuters)]'
+    - url: https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece
+      display: (The Hindu)
+      publisher: The Hindu
+      via: null
+      language: null
+      raw: '[https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece (''''The Hindu'''')]'
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 3
+    - 2
+    parent_path:
+    - 3
+    line: 19
+    raw: '**At least 15 people are injured in clashes between members of the [[Bangladesh Nationalist Party]] and its student wing, [[Bangladesh Jatiotabadi Chatra Dal|Chhatra Dal]], in [[Satkhira District]], [[Bangladesh]]. [https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786 (''''The Business Standard'''')] '
+    text: At least 15 people are injured in clashes between members of the Bangladesh Nationalist Party and its student wing, Chhatra Dal, in Satkhira District, Bangladesh.
+    links:
+    - surface: Bangladesh Nationalist Party
+      target: Bangladesh Nationalist Party
+      red_link: null
+      raw: '[[Bangladesh Nationalist Party]]'
+    - surface: Chhatra Dal
+      target: Bangladesh Jatiotabadi Chatra Dal
+      red_link: null
+      raw: '[[Bangladesh Jatiotabadi Chatra Dal|Chhatra Dal]]'
+    - surface: Satkhira District
+      target: Satkhira District
+      red_link: null
+      raw: '[[Satkhira District]]'
+    - surface: Bangladesh
+      target: Bangladesh
+      red_link: null
+      raw: '[[Bangladesh]]'
+    citations:
+    - url: https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786
+      display: (The Business Standard)
+      publisher: The Business Standard
+      via: null
+      language: null
+      raw: '[https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786 (''''The Business Standard'''')]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 4
+    parent_path: null
+    line: 20
+    raw: '*[[2026 Barič explosions]]'
+    text: 2026 Barič explosions
+    links:
+    - surface: 2026 Barič explosions
+      target: 2026 Barič explosions
+      red_link: null
+      raw: '[[2026 Barič explosions]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 4
+    - 1
+    parent_path:
+    - 4
+    line: 21
+    raw: '**US intelligence believes Russia''s military intelligence service, the [[GRU (Russian Federation)|GRU]], was behind the deadly explosions at the [[Serbia|Serbian]] explosives factory in [[Barič]] according to a [[New York Times]] report. [https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false (''''The New York Times'''')]'
+    text: US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.
+    links:
+    - surface: GRU
+      target: GRU (Russian Federation)
+      red_link: null
+      raw: '[[GRU (Russian Federation)|GRU]]'
+    - surface: Serbian
+      target: Serbia
+      red_link: null
+      raw: '[[Serbia|Serbian]]'
+    - surface: Barič
+      target: Barič
+      red_link: null
+      raw: '[[Barič]]'
+    - surface: New York Times
+      target: New York Times
+      red_link: null
+      raw: '[[New York Times]]'
+    citations:
+    - url: https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false
+      display: (The New York Times)
+      publisher: The New York Times
+      via: null
+      language: null
+      raw: '[https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false (''''The New York Times'''')]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 5
+    parent_path: null
+    line: 22
+    raw: '*[[Protests against Gadi Eisenkot]]'
+    text: Protests against Gadi Eisenkot
+    links:
+    - surface: Protests against Gadi Eisenkot
+      target: Protests against Gadi Eisenkot
+      red_link: null
+      raw: '[[Protests against Gadi Eisenkot]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 5
+    - 1
+    parent_path:
+    - 5
+    line: 23
+    raw: '**At least 43 [[Israel Police|police]] officers and 24 protesters are injured as thousands of supporters of former [[Prime Minister of Israel|Prime Minister]] [[Benjamin Netanyahu]] clash with police in [[Tel Aviv]], [[Israel]], blocking the [[Ayalon Highway]], [[arson|setting fire]] to a police vehicle, and [[Stone throwing|throwing rocks]] and [[pyrotechnics]] during protests against the [[Thirty-eighth government of Israel|new government]] of current Prime Minister [[Gadi Eisenkot]]. [https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9 (AP)] [https://www.ynetnews.com/article/r1m3z2ezql (Ynet News)]'
+    text: At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.
+    links:
+    - surface: police
+      target: Israel Police
+      red_link: null
+      raw: '[[Israel Police|police]]'
+    - surface: Prime Minister
+      target: Prime Minister of Israel
+      red_link: null
+      raw: '[[Prime Minister of Israel|Prime Minister]]'
+    - surface: Benjamin Netanyahu
+      target: Benjamin Netanyahu
+      red_link: null
+      raw: '[[Benjamin Netanyahu]]'
+    - surface: Tel Aviv
+      target: Tel Aviv
+      red_link: null
+      raw: '[[Tel Aviv]]'
+    - surface: Israel
+      target: Israel
+      red_link: null
+      raw: '[[Israel]]'
+    - surface: Ayalon Highway
+      target: Ayalon Highway
+      red_link: null
+      raw: '[[Ayalon Highway]]'
+    - surface: setting fire
+      target: arson
+      red_link: null
+      raw: '[[arson|setting fire]]'
+    - surface: throwing rocks
+      target: Stone throwing
+      red_link: null
+      raw: '[[Stone throwing|throwing rocks]]'
+    - surface: pyrotechnics
+      target: pyrotechnics
+      red_link: null
+      raw: '[[pyrotechnics]]'
+    - surface: new government
+      target: Thirty-eighth government of Israel
+      red_link: null
+      raw: '[[Thirty-eighth government of Israel|new government]]'
+    - surface: Gadi Eisenkot
+      target: Gadi Eisenkot
+      red_link: null
+      raw: '[[Gadi Eisenkot]]'
+    citations:
+    - url: https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9
+      display: (AP)
+      publisher: AP
+      via: null
+      language: null
+      raw: '[https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9 (AP)]'
+    - url: https://www.ynetnews.com/article/r1m3z2ezql
+      display: (Ynet News)
+      publisher: Ynet News
+      via: null
+      language: null
+      raw: '[https://www.ynetnews.com/article/r1m3z2ezql (Ynet News)]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 6
+    parent_path: null
+    line: 24
+    raw: '*[[Nigerian bandit conflict]]'
+    text: Nigerian bandit conflict
+    links:
+    - surface: Nigerian bandit conflict
+      target: Nigerian bandit conflict
+      red_link: null
+      raw: '[[Nigerian bandit conflict]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 6
+    - 1
+    parent_path:
+    - 6
+    line: 25
+    raw: '**Four people are killed and four others are abducted in two bandit attacks in [[Lokoja]], [[Kogi State]], [[Nigeria]]. [https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/ (''''The Punch'''')] [https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/ (Daily Trust)]'
+    text: Four people are killed and four others are abducted in two bandit attacks in Lokoja, Kogi State, Nigeria.
+    links:
+    - surface: Lokoja
+      target: Lokoja
+      red_link: null
+      raw: '[[Lokoja]]'
+    - surface: Kogi State
+      target: Kogi State
+      red_link: null
+      raw: '[[Kogi State]]'
+    - surface: Nigeria
+      target: Nigeria
+      red_link: null
+      raw: '[[Nigeria]]'
+    citations:
+    - url: https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/
+      display: (The Punch)
+      publisher: The Punch
+      via: null
+      language: null
+      raw: '[https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/ (''''The Punch'''')]'
+    - url: https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/
+      display: (Daily Trust)
+      publisher: Daily Trust
+      via: null
+      language: null
+      raw: '[https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/ (Daily Trust)]'
+  line: 3
+  raw: '''''''Armed conflicts and attacks'''''''
+- name: Disasters and accidents
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 28
+    raw: '*[[2026 Kulti coal mine disaster]]'
+    text: 2026 Kulti coal mine disaster
+    links:
+    - surface: 2026 Kulti coal mine disaster
+      target: 2026 Kulti coal mine disaster
+      red_link: null
+      raw: '[[2026 Kulti coal mine disaster]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 29
+    raw: '**The death toll from the explosion in a coal mine in [[Asansol]], [[West Bengal]], [[India]], rises to 50, while around eight others are ‌missing. [[Chief Minister of West Bengal|State chief minister]] [[Suvendu Adhikari]] announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested. [https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/ (Reuters)] [https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms (''''The Times of India'''')]'
+    text: The death toll from the explosion in a coal mine in Asansol, West Bengal, India, rises to 50, while around eight others are ‌missing. State chief minister Suvendu Adhikari announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested.
+    links:
+    - surface: Asansol
+      target: Asansol
+      red_link: null
+      raw: '[[Asansol]]'
+    - surface: West Bengal
+      target: West Bengal
+      red_link: null
+      raw: '[[West Bengal]]'
+    - surface: India
+      target: India
+      red_link: null
+      raw: '[[India]]'
+    - surface: State chief minister
+      target: Chief Minister of West Bengal
+      red_link: null
+      raw: '[[Chief Minister of West Bengal|State chief minister]]'
+    - surface: Suvendu Adhikari
+      target: Suvendu Adhikari
+      red_link: null
+      raw: '[[Suvendu Adhikari]]'
+    citations:
+    - url: https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/ (Reuters)]'
+    - url: https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms
+      display: (The Times of India)
+      publisher: The Times of India
+      via: null
+      language: null
+      raw: '[https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms (''''The Times of India'''')]'
+  - role: event
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 2
+    parent_path: null
+    line: 30
+    raw: '*Five people are killed after a [[pickup truck]] crashes into a tree in [[San Lorenzo, Guimaras]], [[Philippines]], while heading to [[Jordan, Guimaras|Jordan]]. [https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash (''''Manila Bulletin'''')]'
+    text: Five people are killed after a pickup truck crashes into a tree in San Lorenzo, Guimaras, Philippines, while heading to Jordan.
+    links:
+    - surface: pickup truck
+      target: pickup truck
+      red_link: null
+      raw: '[[pickup truck]]'
+    - surface: San Lorenzo, Guimaras
+      target: San Lorenzo, Guimaras
+      red_link: null
+      raw: '[[San Lorenzo, Guimaras]]'
+    - surface: Philippines
+      target: Philippines
+      red_link: null
+      raw: '[[Philippines]]'
+    - surface: Jordan
+      target: Jordan, Guimaras
+      red_link: null
+      raw: '[[Jordan, Guimaras|Jordan]]'
+    citations:
+    - url: https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash
+      display: (Manila Bulletin)
+      publisher: Manila Bulletin
+      via: null
+      language: null
+      raw: '[https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash (''''Manila Bulletin'''')]'
+  line: 27
+  raw: '''''''Disasters and accidents'''''''
+- name: Law and crime
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 33
+    raw: '*[[2026 French civil unrest]]'
+    text: 2026 French civil unrest
+    links:
+    - surface: 2026 French civil unrest
+      target: 2026 French civil unrest
+      red_link: null
+      raw: '[[2026 French civil unrest]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 34
+    raw: '**[[France|French]] [[Minister of the Interior (France)|interior minister]] [[Laurent Nuñez]] announces the arrest of 662 people and authorizes the use of [[tear gas]] to contain [[Cost-of-living crisis|cost-of-living protests]] and riots involving about 73,000 protesters in [[Paris]] and other cities such as [[Lyon]] and [[Marseille]], amid the deployment of 70,000 security personnel. [https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students (AFP via France 24)] [https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/ (Reuters)]'
+    text: French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.
+    links:
+    - surface: French
+      target: France
+      red_link: null
+      raw: '[[France|French]]'
+    - surface: interior minister
+      target: Minister of the Interior (France)
+      red_link: null
+      raw: '[[Minister of the Interior (France)|interior minister]]'
+    - surface: Laurent Nuñez
+      target: Laurent Nuñez
+      red_link: null
+      raw: '[[Laurent Nuñez]]'
+    - surface: tear gas
+      target: tear gas
+      red_link: null
+      raw: '[[tear gas]]'
+    - surface: cost-of-living protests
+      target: Cost-of-living crisis
+      red_link: null
+      raw: '[[Cost-of-living crisis|cost-of-living protests]]'
+    - surface: Paris
+      target: Paris
+      red_link: null
+      raw: '[[Paris]]'
+    - surface: Lyon
+      target: Lyon
+      red_link: null
+      raw: '[[Lyon]]'
+    - surface: Marseille
+      target: Marseille
+      red_link: null
+      raw: '[[Marseille]]'
+    citations:
+    - url: https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students
+      display: (AFP via France 24)
+      publisher: AFP
+      via: France 24
+      language: null
+      raw: '[https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students (AFP via France 24)]'
+    - url: https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/ (Reuters)]'
+  line: 32
+  raw: '''''''Law and crime'''''''
+warnings:
+- code: UNSUPPORTED_CONTENT
+  date: '2026-12-19'
+  source_page: Portal:Current events/2026 December 19
+  revision_id: 1392876999
+  source_sha256: 628dc8fc907edf206e14fd18deaf4adb1ef8c592a3791cca050f8010b419af81
+  category: null
+  source_path: null
+  line: 1
+  raw: '{{Current events|year=2026|month=12|day=19|top=yes}}'
+  interpretation: null
+  message: Unrecognized structural content retained in warning
+  resolution: null
+- code: UNSUPPORTED_CONTENT
+  date: '2026-12-19'
+  source_page: Portal:Current events/2026 December 19
+  revision_id: 1392876999
+  source_sha256: 628dc8fc907edf206e14fd18deaf4adb1ef8c592a3791cca050f8010b419af81
+  category: Law and crime
+  source_path: null
+  line: 36
+  raw: '{{Current events|year=2026|month=12|day=19|bottom=yes}}'
+  interpretation: null
+  message: Unrecognized structural content retained in warning
+  resolution: null
