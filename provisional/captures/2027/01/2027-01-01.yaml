@@ -1,0 +1,940 @@
+schema_version: extraction-1.0
+date: '2027-01-01'
+source_page:
+  page: Portal:Current events/2027 January 1
+  revision_id: 1394500815
+  revision_timestamp: '2027-01-02T06:12:17Z'
+  source_mode: wikitext
+  source_sha256: a7d99670fb51d0169064245b1f7d6c9ff88f57f06bf6d408ce04622fee2dd72c
+categories:
+- name: Armed conflicts and attacks
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 4
+    raw: '*[[Middle Eastern crisis (2023–present)|Middle Eastern crisis]]'
+    text: Middle Eastern crisis
+    links:
+    - surface: Middle Eastern crisis
+      target: Middle Eastern crisis (2023–present)
+      red_link: null
+      raw: '[[Middle Eastern crisis (2023–present)|Middle Eastern crisis]]'
+    citations: []
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 5
+    raw: '**[[Iran war (2026–present)|Iran war]]'
+    text: Iran war
+    links:
+    - surface: Iran war
+      target: Iran war (2026–present)
+      red_link: null
+      raw: '[[Iran war (2026–present)|Iran war]]'
+    citations: []
+  - role: topic
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 1
+    - 1
+    - 1
+    parent_path:
+    - 1
+    - 1
+    line: 6
+    raw: '***[[2027 Israeli–United States strikes on Iran]]'
+    text: 2027 Israeli–United States strikes on Iran
+    links:
+    - surface: 2027 Israeli–United States strikes on Iran
+      target: 2027 Israeli–United States strikes on Iran
+      red_link: null
+      raw: '[[2027 Israeli–United States strikes on Iran]]'
+    citations: []
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 1
+    - 1
+    - 1
+    parent_path:
+    - 1
+    - 1
+    - 1
+    line: 7
+    raw: '****The [[United States]] [[United States Armed Forces|military]] and [[Israel]]i [[Israeli Air Force|Air Force]] launch renewed attacks upon multiple targets in [[Tehran]]. Explosions are also reported in other [[Iran|Iranian]] cities, including [[Isfahan]], [[Mashhad]], and [[Qazvin]]. [https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities (Al Jazeera)] [https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a (AP)] [https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/ (Reuters)]'
+    text: The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.
+    links:
+    - surface: United States
+      target: United States
+      red_link: null
+      raw: '[[United States]]'
+    - surface: military
+      target: United States Armed Forces
+      red_link: null
+      raw: '[[United States Armed Forces|military]]'
+    - surface: Israel
+      target: Israel
+      red_link: null
+      raw: '[[Israel]]'
+    - surface: Air Force
+      target: Israeli Air Force
+      red_link: null
+      raw: '[[Israeli Air Force|Air Force]]'
+    - surface: Tehran
+      target: Tehran
+      red_link: null
+      raw: '[[Tehran]]'
+    - surface: Iranian
+      target: Iran
+      red_link: null
+      raw: '[[Iran|Iranian]]'
+    - surface: Isfahan
+      target: Isfahan
+      red_link: null
+      raw: '[[Isfahan]]'
+    - surface: Mashhad
+      target: Mashhad
+      red_link: null
+      raw: '[[Mashhad]]'
+    - surface: Qazvin
+      target: Qazvin
+      red_link: null
+      raw: '[[Qazvin]]'
+    citations:
+    - url: https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities (Al Jazeera)]'
+    - url: https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a
+      display: (AP)
+      publisher: AP
+      via: null
+      language: null
+      raw: '[https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a (AP)]'
+    - url: https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/ (Reuters)]'
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 1
+    - 1
+    - 2
+    parent_path:
+    - 1
+    - 1
+    - 1
+    line: 8
+    raw: '****Israeli sources confirm that the country''s air force struck Mashhad in an attempt to assassinate [[Supreme Leader of Iran|Iranian supreme leader]] [[Mojtaba Khamenei]]. [https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel (''''Axios'''')] [https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/ (Reuters)] [https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/ (''''The Times of Israel'''')]'
+    text: Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian supreme leader Mojtaba Khamenei.
+    links:
+    - surface: Iranian supreme leader
+      target: Supreme Leader of Iran
+      red_link: null
+      raw: '[[Supreme Leader of Iran|Iranian supreme leader]]'
+    - surface: Mojtaba Khamenei
+      target: Mojtaba Khamenei
+      red_link: null
+      raw: '[[Mojtaba Khamenei]]'
+    citations:
+    - url: https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel
+      display: (Axios)
+      publisher: Axios
+      via: null
+      language: null
+      raw: '[https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel (''''Axios'''')]'
+    - url: https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/ (Reuters)]'
+    - url: https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/
+      display: (The Times of Israel)
+      publisher: The Times of Israel
+      via: null
+      language: null
+      raw: '[https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/ (''''The Times of Israel'''')]'
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 1
+    - 1
+    - 3
+    parent_path:
+    - 1
+    - 1
+    - 1
+    line: 9
+    raw: '****Iran launches attacks on Israel, with explosions reported in [[Tel Aviv]]. [https://aje.news/xmjeo3?update=5297889 (Al Jazeera)] [https://aje.news/xmjeo3?update=5297921 (Al Jazeera)]'
+    text: Iran launches attacks on Israel, with explosions reported in Tel Aviv.
+    links:
+    - surface: Tel Aviv
+      target: Tel Aviv
+      red_link: null
+      raw: '[[Tel Aviv]]'
+    citations:
+    - url: https://aje.news/xmjeo3?update=5297889
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://aje.news/xmjeo3?update=5297889 (Al Jazeera)]'
+    - url: https://aje.news/xmjeo3?update=5297921
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://aje.news/xmjeo3?update=5297921 (Al Jazeera)]'
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 1
+    - 1
+    - 4
+    parent_path:
+    - 1
+    - 1
+    - 1
+    line: 10
+    raw: '****The [[United States Central Command]] confirms it dropped a [[GBU-43/B MOAB]] on Iran to target military commanders, missile launch sites, and the [[Nuclear program of Iran|nuclear program]]. [https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/ (''''Air & Space Forces Magazine'''')]'
+    text: The United States Central Command confirms it dropped a GBU-43/B MOAB on Iran to target military commanders, missile launch sites, and the nuclear program.
+    links:
+    - surface: United States Central Command
+      target: United States Central Command
+      red_link: null
+      raw: '[[United States Central Command]]'
+    - surface: GBU-43/B MOAB
+      target: GBU-43/B MOAB
+      red_link: null
+      raw: '[[GBU-43/B MOAB]]'
+    - surface: nuclear program
+      target: Nuclear program of Iran
+      red_link: null
+      raw: '[[Nuclear program of Iran|nuclear program]]'
+    citations:
+    - url: https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/
+      display: (Air & Space Forces Magazine)
+      publisher: Air & Space Forces Magazine
+      via: null
+      language: null
+      raw: '[https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/ (''''Air & Space Forces Magazine'''')]'
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 2
+    parent_path:
+    - 1
+    line: 11
+    raw: '**[[Gaza war]]'
+    text: Gaza war
+    links:
+    - surface: Gaza war
+      target: Gaza war
+      red_link: null
+      raw: '[[Gaza war]]'
+    citations: []
+  - role: topic
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 1
+    - 2
+    - 1
+    parent_path:
+    - 1
+    - 2
+    line: 12
+    raw: '***[[Israeli bombing of the Gaza Strip]]'
+    text: Israeli bombing of the Gaza Strip
+    links:
+    - surface: Israeli bombing of the Gaza Strip
+      target: Israeli bombing of the Gaza Strip
+      red_link: null
+      raw: '[[Israeli bombing of the Gaza Strip]]'
+    citations: []
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 2
+    - 1
+    - 1
+    parent_path:
+    - 1
+    - 2
+    - 1
+    line: 13
+    raw: '****Israel launches airstrikes and artillery attacks across the [[Gaza Strip]] in [[Palestine]], killing at least 20 [[Palestinians]], including two children and a [[Killing of health workers in the Gaza war|paramedic]]. [https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143 (Al Jazeera)] [https://www.bbc.com/news/articles/cmzxx0gyj8k0o (BBC News)]'
+    text: Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.
+    links:
+    - surface: Gaza Strip
+      target: Gaza Strip
+      red_link: null
+      raw: '[[Gaza Strip]]'
+    - surface: Palestine
+      target: Palestine
+      red_link: null
+      raw: '[[Palestine]]'
+    - surface: Palestinians
+      target: Palestinians
+      red_link: null
+      raw: '[[Palestinians]]'
+    - surface: paramedic
+      target: Killing of health workers in the Gaza war
+      red_link: null
+      raw: '[[Killing of health workers in the Gaza war|paramedic]]'
+    citations:
+    - url: https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143
+      display: (Al Jazeera)
+      publisher: Al Jazeera
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143 (Al Jazeera)]'
+    - url: https://www.bbc.com/news/articles/cmzxx0gyj8k0o
+      display: (BBC News)
+      publisher: BBC News
+      via: null
+      language: null
+      raw: '[https://www.bbc.com/news/articles/cmzxx0gyj8k0o (BBC News)]'
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 2
+    - 1
+    - 2
+    parent_path:
+    - 1
+    - 2
+    - 1
+    line: 14
+    raw: '****The [[Israel Defense Forces]] says that they have killed five [[Hamas]] and [[Palestinian Islamic Jihad]] militants in its recent attacks, including a Hamas sniper who took part in the [[October 7 attacks]]. [https://www.jpost.com/israel-news/defense-news/article-920058 (''''The Jerusalem Post'''')]'
+    text: The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks.
+    links:
+    - surface: Israel Defense Forces
+      target: Israel Defense Forces
+      red_link: null
+      raw: '[[Israel Defense Forces]]'
+    - surface: Hamas
+      target: Hamas
+      red_link: null
+      raw: '[[Hamas]]'
+    - surface: Palestinian Islamic Jihad
+      target: Palestinian Islamic Jihad
+      red_link: null
+      raw: '[[Palestinian Islamic Jihad]]'
+    - surface: October 7 attacks
+      target: October 7 attacks
+      red_link: null
+      raw: '[[October 7 attacks]]'
+    citations:
+    - url: https://www.jpost.com/israel-news/defense-news/article-920058
+      display: (The Jerusalem Post)
+      publisher: The Jerusalem Post
+      via: null
+      language: null
+      raw: '[https://www.jpost.com/israel-news/defense-news/article-920058 (''''The Jerusalem Post'''')]'
+  - role: topic
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 3
+    parent_path:
+    - 1
+    line: 15
+    raw: '**[[Yemeni civil war (2014–present)|Yemeni civil war]]'
+    text: Yemeni civil war
+    links:
+    - surface: Yemeni civil war
+      target: Yemeni civil war (2014–present)
+      red_link: null
+      raw: '[[Yemeni civil war (2014–present)|Yemeni civil war]]'
+    citations: []
+  - role: topic
+    depth: 3
+    list_marker: '***'
+    source_path:
+    - 1
+    - 3
+    - 1
+    parent_path:
+    - 1
+    - 3
+    line: 16
+    raw: '***[[2026–2027 Yemen offensives]]'
+    text: 2026–2027 Yemen offensives
+    links:
+    - surface: 2026–2027 Yemen offensives
+      target: 2026–2027 Yemen offensives
+      red_link: null
+      raw: '[[2026–2027 Yemen offensives]]'
+    citations: []
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 3
+    - 1
+    - 1
+    parent_path:
+    - 1
+    - 3
+    - 1
+    line: 17
+    raw: '****The [[Yemeni Air Force]] launches five [[airstrike]]s on [[Houthis]] in [[Taiz Governorate]], [[Yemen]]. [https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343 (Al Jazeera English)]'
+    text: The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.
+    links:
+    - surface: Yemeni Air Force
+      target: Yemeni Air Force
+      red_link: null
+      raw: '[[Yemeni Air Force]]'
+    - surface: airstrike
+      target: airstrike
+      red_link: null
+      raw: '[[airstrike]]'
+    - surface: Houthis
+      target: Houthis
+      red_link: null
+      raw: '[[Houthis]]'
+    - surface: Taiz Governorate
+      target: Taiz Governorate
+      red_link: null
+      raw: '[[Taiz Governorate]]'
+    - surface: Yemen
+      target: Yemen
+      red_link: null
+      raw: '[[Yemen]]'
+    citations:
+    - url: https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343
+      display: (Al Jazeera English)
+      publisher: Al Jazeera English
+      via: null
+      language: null
+      raw: '[https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343 (Al Jazeera English)]'
+  - role: event
+    depth: 4
+    list_marker: '****'
+    source_path:
+    - 1
+    - 3
+    - 1
+    - 2
+    parent_path:
+    - 1
+    - 3
+    - 1
+    line: 18
+    raw: '****A [[Saudi Arabia]]n airstrike in [[''Amran]], Yemen, kills eleven people and injures 17. [https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/ (Reuters)]'
+    text: A Saudi Arabian airstrike in 'Amran, Yemen, kills eleven people and injures 17.
+    links:
+    - surface: Saudi Arabia
+      target: Saudi Arabia
+      red_link: null
+      raw: '[[Saudi Arabia]]'
+    - surface: '''Amran'
+      target: '''Amran'
+      red_link: null
+      raw: '[[''Amran]]'
+    citations:
+    - url: https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/ (Reuters)]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 2
+    parent_path: null
+    line: 19
+    raw: '*[[2026 Bangladesh political violence|2026–2027 Bangladesh political violence]]'
+    text: 2026–2027 Bangladesh political violence
+    links:
+    - surface: 2026–2027 Bangladesh political violence
+      target: 2026 Bangladesh political violence
+      red_link: null
+      raw: '[[2026 Bangladesh political violence|2026–2027 Bangladesh political violence]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 2
+    - 1
+    parent_path:
+    - 2
+    line: 20
+    raw: '**At least six people are killed and at least 20 others are injured in clashes between [[Law enforcement in Bangladesh|law enforcement]] and [[Awami League]] supporters in [[Tungipara Upazila]], [[Gopalganj District, Bangladesh|Gopalganj District]], [[Bangladesh]], causing authorities to impose [[Section 144]] restrictions across the district. [https://www.newagebd.net/post/law-order/329653/6-killed-20-injured-in-clash-between-joint-forces-al-activists-in-gopalganj (''''New Age'''')] [https://www.tbsnews.net/bangladesh/death-toll-gopalganj-clash-rises-six-20-injured-1649086 (''''The Business Standard'''')]'
+    text: At least six people are killed and at least 20 others are injured in clashes between law enforcement and Awami League supporters in Tungipara Upazila, Gopalganj District, Bangladesh, causing authorities to impose Section 144 restrictions across the district.
+    links:
+    - surface: law enforcement
+      target: Law enforcement in Bangladesh
+      red_link: null
+      raw: '[[Law enforcement in Bangladesh|law enforcement]]'
+    - surface: Awami League
+      target: Awami League
+      red_link: null
+      raw: '[[Awami League]]'
+    - surface: Tungipara Upazila
+      target: Tungipara Upazila
+      red_link: null
+      raw: '[[Tungipara Upazila]]'
+    - surface: Gopalganj District
+      target: Gopalganj District, Bangladesh
+      red_link: null
+      raw: '[[Gopalganj District, Bangladesh|Gopalganj District]]'
+    - surface: Bangladesh
+      target: Bangladesh
+      red_link: null
+      raw: '[[Bangladesh]]'
+    - surface: Section 144
+      target: Section 144
+      red_link: null
+      raw: '[[Section 144]]'
+    citations:
+    - url: https://www.newagebd.net/post/law-order/329653/6-killed-20-injured-in-clash-between-joint-forces-al-activists-in-gopalganj
+      display: (New Age)
+      publisher: New Age
+      via: null
+      language: null
+      raw: '[https://www.newagebd.net/post/law-order/329653/6-killed-20-injured-in-clash-between-joint-forces-al-activists-in-gopalganj (''''New Age'''')]'
+    - url: https://www.tbsnews.net/bangladesh/death-toll-gopalganj-clash-rises-six-20-injured-1649086
+      display: (The Business Standard)
+      publisher: The Business Standard
+      via: null
+      language: null
+      raw: '[https://www.tbsnews.net/bangladesh/death-toll-gopalganj-clash-rises-six-20-injured-1649086 (''''The Business Standard'''')]'
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 3
+    parent_path: null
+    line: 21
+    raw: '*[[Colombian conflict]]'
+    text: Colombian conflict
+    links:
+    - surface: Colombian conflict
+      target: Colombian conflict
+      red_link: null
+      raw: '[[Colombian conflict]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 3
+    - 1
+    parent_path:
+    - 3
+    line: 22
+    raw: '**A truck explodes outside a military base in [[Pamplona, Norte de Santander|Pamplona]], [[Norte de Santander Department|Norte de Santander]], [[Colombia]], killing two people and wounding 10 more. Authorities blame the [[National Liberation Army (Colombia)|National Liberation Army]]. [https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/ (''''The Punch'''')]'
+    text: A truck explodes outside a military base in Pamplona, Norte de Santander, Colombia, killing two people and wounding 10 more. Authorities blame the National Liberation Army.
+    links:
+    - surface: Pamplona
+      target: Pamplona, Norte de Santander
+      red_link: null
+      raw: '[[Pamplona, Norte de Santander|Pamplona]]'
+    - surface: Norte de Santander
+      target: Norte de Santander Department
+      red_link: null
+      raw: '[[Norte de Santander Department|Norte de Santander]]'
+    - surface: Colombia
+      target: Colombia
+      red_link: null
+      raw: '[[Colombia]]'
+    - surface: National Liberation Army
+      target: National Liberation Army (Colombia)
+      red_link: null
+      raw: '[[National Liberation Army (Colombia)|National Liberation Army]]'
+    citations:
+    - url: https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/
+      display: (The Punch)
+      publisher: The Punch
+      via: null
+      language: null
+      raw: '[https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/ (''''The Punch'''')]'
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 3
+    - 2
+    parent_path:
+    - 3
+    line: 23
+    raw: '**The [[Colombian military]] bombs what [[President of Colombia|President]] [[Abelardo de la Espriella]] calls "high-value strategic [[Narcoterrorism|narco-terrorist]] targets" in [[La Guajira Department|La Guajira]], killing at least 31 people, including two civilians. [https://www.france24.com/en/live-news/20270101-colombia-military-kills-29-in-strike-on-drug-trafficking-group-president (AFP via France 24)]'
+    text: The Colombian military bombs what President Abelardo de la Espriella calls "high-value strategic narco-terrorist targets" in La Guajira, killing at least 31 people, including two civilians.
+    links:
+    - surface: Colombian military
+      target: Colombian military
+      red_link: null
+      raw: '[[Colombian military]]'
+    - surface: President
+      target: President of Colombia
+      red_link: null
+      raw: '[[President of Colombia|President]]'
+    - surface: Abelardo de la Espriella
+      target: Abelardo de la Espriella
+      red_link: null
+      raw: '[[Abelardo de la Espriella]]'
+    - surface: narco-terrorist
+      target: Narcoterrorism
+      red_link: null
+      raw: '[[Narcoterrorism|narco-terrorist]]'
+    - surface: La Guajira
+      target: La Guajira Department
+      red_link: null
+      raw: '[[La Guajira Department|La Guajira]]'
+    citations:
+    - url: https://www.france24.com/en/live-news/20270101-colombia-military-kills-29-in-strike-on-drug-trafficking-group-president
+      display: (AFP via France 24)
+      publisher: AFP
+      via: France 24
+      language: null
+      raw: '[https://www.france24.com/en/live-news/20270101-colombia-military-kills-29-in-strike-on-drug-trafficking-group-president (AFP via France 24)]'
+  line: 3
+  raw: '''''''Armed conflicts and attacks'''''''
+- name: Arts and culture
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 26
+    raw: '*[[2027 in public domain]]'
+    text: 2027 in public domain
+    links:
+    - surface: 2027 in public domain
+      target: 2027 in public domain
+      red_link: null
+      raw: '[[2027 in public domain]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 27
+    raw: '**[[Public Domain Day]] occurs in international [[copyright]] law. Works newly entering the [[public domain]] include the 1931 [[Cinema of the United States|American films]] ''''[[Frankenstein (1931 film)|Frankenstein]]'''' and ''''[[Dracula (1931 English-language film)|Dracula]]'''', the first named appearance of the [[The Walt Disney Company|Disney]] character [[Pluto (Disney)|Pluto]], and the first appearance of the [[French literature|French children''s book]] character [[Babar the Elephant]]. [https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/ (''''Smithsonian'''')] [https://www.cbsnews.com/news/notable-works-public-domain-list-2027/ (CBS News)]'
+    text: Public Domain Day occurs in international copyright law. Works newly entering the public domain include the 1931 American films Frankenstein and Dracula, the first named appearance of the Disney character Pluto, and the first appearance of the French children's book character Babar the Elephant.
+    links:
+    - surface: Public Domain Day
+      target: Public Domain Day
+      red_link: null
+      raw: '[[Public Domain Day]]'
+    - surface: copyright
+      target: copyright
+      red_link: null
+      raw: '[[copyright]]'
+    - surface: public domain
+      target: public domain
+      red_link: null
+      raw: '[[public domain]]'
+    - surface: American films
+      target: Cinema of the United States
+      red_link: null
+      raw: '[[Cinema of the United States|American films]]'
+    - surface: Frankenstein
+      target: Frankenstein (1931 film)
+      red_link: null
+      raw: '[[Frankenstein (1931 film)|Frankenstein]]'
+    - surface: Dracula
+      target: Dracula (1931 English-language film)
+      red_link: null
+      raw: '[[Dracula (1931 English-language film)|Dracula]]'
+    - surface: Disney
+      target: The Walt Disney Company
+      red_link: null
+      raw: '[[The Walt Disney Company|Disney]]'
+    - surface: Pluto
+      target: Pluto (Disney)
+      red_link: null
+      raw: '[[Pluto (Disney)|Pluto]]'
+    - surface: French children's book
+      target: French literature
+      red_link: null
+      raw: '[[French literature|French children''s book]]'
+    - surface: Babar the Elephant
+      target: Babar the Elephant
+      red_link: null
+      raw: '[[Babar the Elephant]]'
+    citations:
+    - url: https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/
+      display: (Smithsonian)
+      publisher: Smithsonian
+      via: null
+      language: null
+      raw: '[https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/ (''''Smithsonian'''')]'
+    - url: https://www.cbsnews.com/news/notable-works-public-domain-list-2027/
+      display: (CBS News)
+      publisher: CBS News
+      via: null
+      language: null
+      raw: '[https://www.cbsnews.com/news/notable-works-public-domain-list-2027/ (CBS News)]'
+  line: 25
+  raw: '''''''Arts and culture'''''''
+- name: Business and economy
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 30
+    raw: '*[[Collapse of Evergrande Group]]'
+    text: Collapse of Evergrande Group
+    links:
+    - surface: Collapse of Evergrande Group
+      target: Collapse of Evergrande Group
+      red_link: null
+      raw: '[[Collapse of Evergrande Group]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 31
+    raw: '**An [[intermediate people''s court]] in [[Guangzhou]], [[China]], declares Hengda Real Estate Group, [[Evergrande Group]]''s principal [[property development]] subsidiary, [[Bankruptcy in China|bankrupt]] after determining that the company cannot repay its debts and lacks sufficient assets to cover its [[liabilities]]. [https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt (AFP)] [https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/ (Reuters)]'
+    text: An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.
+    links:
+    - surface: intermediate people's court
+      target: intermediate people's court
+      red_link: null
+      raw: '[[intermediate people''s court]]'
+    - surface: Guangzhou
+      target: Guangzhou
+      red_link: null
+      raw: '[[Guangzhou]]'
+    - surface: China
+      target: China
+      red_link: null
+      raw: '[[China]]'
+    - surface: Evergrande Group
+      target: Evergrande Group
+      red_link: null
+      raw: '[[Evergrande Group]]'
+    - surface: property development
+      target: property development
+      red_link: null
+      raw: '[[property development]]'
+    - surface: bankrupt
+      target: Bankruptcy in China
+      red_link: null
+      raw: '[[Bankruptcy in China|bankrupt]]'
+    - surface: liabilities
+      target: liabilities
+      red_link: null
+      raw: '[[liabilities]]'
+    citations:
+    - url: https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt
+      display: (AFP)
+      publisher: AFP
+      via: null
+      language: null
+      raw: '[https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt (AFP)]'
+    - url: https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/
+      display: (Reuters)
+      publisher: Reuters
+      via: null
+      language: null
+      raw: '[https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/ (Reuters)]'
+  line: 29
+  raw: '''''''Business and economy'''''''
+- name: Health and environment
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 34
+    raw: '*[[Smoking in the United Kingdom]]'
+    text: Smoking in the United Kingdom
+    links:
+    - surface: Smoking in the United Kingdom
+      target: Smoking in the United Kingdom
+      red_link: null
+      raw: '[[Smoking in the United Kingdom]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 35
+    raw: '**The [[Tobacco and Vapes Act 2026]] enters into force in the [[United Kingdom]], [[Generational smoking ban|banning]] the sale of [[cigarette]]s and [[tobacco]] products to anyone born in 2009 or later. [https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk (AFP)] [https://www.bbc.com/news/articles/crvgg0ll4wyko (BBC News)]'
+    text: The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.
+    links:
+    - surface: Tobacco and Vapes Act 2026
+      target: Tobacco and Vapes Act 2026
+      red_link: null
+      raw: '[[Tobacco and Vapes Act 2026]]'
+    - surface: United Kingdom
+      target: United Kingdom
+      red_link: null
+      raw: '[[United Kingdom]]'
+    - surface: banning
+      target: Generational smoking ban
+      red_link: null
+      raw: '[[Generational smoking ban|banning]]'
+    - surface: cigarette
+      target: cigarette
+      red_link: null
+      raw: '[[cigarette]]'
+    - surface: tobacco
+      target: tobacco
+      red_link: null
+      raw: '[[tobacco]]'
+    citations:
+    - url: https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk
+      display: (AFP)
+      publisher: AFP
+      via: null
+      language: null
+      raw: '[https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk (AFP)]'
+    - url: https://www.bbc.com/news/articles/crvgg0ll4wyko
+      display: (BBC News)
+      publisher: BBC News
+      via: null
+      language: null
+      raw: '[https://www.bbc.com/news/articles/crvgg0ll4wyko (BBC News)]'
+  line: 33
+  raw: '''''''Health and environment'''''''
+- name: International relations
+  links: []
+  citations: []
+  entries:
+  - role: topic
+    depth: 1
+    list_marker: '*'
+    source_path:
+    - 1
+    parent_path: null
+    line: 38
+    raw: '*[[Malaysia–Singapore relations]]'
+    text: Malaysia–Singapore relations
+    links:
+    - surface: Malaysia–Singapore relations
+      target: Malaysia–Singapore relations
+      red_link: null
+      raw: '[[Malaysia–Singapore relations]]'
+    citations: []
+  - role: event
+    depth: 2
+    list_marker: '**'
+    source_path:
+    - 1
+    - 1
+    parent_path:
+    - 1
+    line: 39
+    raw: '**The exemption of [[Singapore]]an citizens from the [[Malaysia Digital Arrival Card]] ends, requiring them to fill out an online form before crossing the [[Malaysia–Singapore border]]. [https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear (''''The Straits Times'''')] [https://www.freemalaysiatoday.com/category/nation/2027/01/01/smooth-rollout-of-digital-arrival-card-system-for-s-poreans-entering-malaysia (''''FMT'''')]'
+    text: The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.
+    links:
+    - surface: Singapore
+      target: Singapore
+      red_link: null
+      raw: '[[Singapore]]'
+    - surface: Malaysia Digital Arrival Card
+      target: Malaysia Digital Arrival Card
+      red_link: null
+      raw: '[[Malaysia Digital Arrival Card]]'
+    - surface: Malaysia–Singapore border
+      target: Malaysia–Singapore border
+      red_link: null
+      raw: '[[Malaysia–Singapore border]]'
+    citations:
+    - url: https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear
+      display: (The Straits Times)
+      publisher: The Straits Times
+      via: null
+      language: null
+      raw: '[https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear (''''The Straits Times'''')]'
+    - url: https://www.freemalaysiatoday.com/category/nation/2027/01/01/smooth-rollout-of-digital-arrival-card-system-for-s-poreans-entering-malaysia
+      display: (FMT)
+      publisher: FMT
+      via: null
+      language: null
+      raw: '[https://www.freemalaysiatoday.com/category/nation/2027/01/01/smooth-rollout-of-digital-arrival-card-system-for-s-poreans-entering-malaysia (''''FMT'''')]'
+  line: 37
+  raw: '''''''International relations'''''''
+warnings:
+- code: UNSUPPORTED_CONTENT
+  date: '2027-01-01'
+  source_page: Portal:Current events/2027 January 1
+  revision_id: 1394500815
+  source_sha256: a7d99670fb51d0169064245b1f7d6c9ff88f57f06bf6d408ce04622fee2dd72c
+  category: null
+  source_path: null
+  line: 1
+  raw: '{{Current events|year=2027|month=01|day=1|top=yes}}'
+  interpretation: null
+  message: Unrecognized structural content retained in warning
+  resolution: null
+- code: UNSUPPORTED_CONTENT
+  date: '2027-01-01'
+  source_page: Portal:Current events/2027 January 1
+  revision_id: 1394500815
+  source_sha256: a7d99670fb51d0169064245b1f7d6c9ff88f57f06bf6d408ce04622fee2dd72c
+  category: International relations
+  source_path: null
+  line: 42
+  raw: '{{Current events|year=2027|month=01|day=1|bottom=yes}}'
+  interpretation: null
+  message: Unrecognized structural content retained in warning
+  resolution: null
